@@ -1,0 +1,415 @@
+{
+  "mode": "live public metadata",
+  "observedAt": "2026-12-28T09:47:03.055819+00:00",
+  "queries": [
+    {
+      "topic": "traceability",
+      "provider": "github",
+      "query": "requirements traceability",
+      "status": "ok",
+      "items": [
+        {
+          "id": "372960341",
+          "name": "awslabs/duvet",
+          "kind": "repository",
+          "url": "https://github.com/awslabs/duvet",
+          "description": "A requirements traceability tool",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.921970+00:00"
+        },
+        {
+          "id": "898539897",
+          "name": "ardoco/ardoco",
+          "kind": "repository",
+          "url": "https://github.com/ardoco/ardoco",
+          "description": "Mono Repo: Contains core, tlr, and inconsistency detection",
+          "license": "NOASSERTION",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.921998+00:00"
+        },
+        {
+          "id": "1225932464",
+          "name": "responsibleai/ASSERT",
+          "kind": "repository",
+          "url": "https://github.com/responsibleai/ASSERT",
+          "description": "Requirement-driven evaluation harness for AI agents and LLM applications. Generate behavior-specific test cases, run them against any target (hosted models, callable wrappers, OTel-traced agents), and inspect local-first artifacts.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.922001+00:00"
+        },
+        {
+          "id": "372960341",
+          "name": "awslabs/duvet",
+          "kind": "repository",
+          "url": "https://github.com/awslabs/duvet",
+          "description": "A requirements traceability tool",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.922004+00:00"
+        },
+        {
+          "id": "1339818373",
+          "name": "Jaaasperr/robot-joint-control",
+          "kind": "repository",
+          "url": "https://github.com/Jaaasperr/robot-joint-control",
+          "description": "Safety-focused robot joint control demonstrator with a Python simulation and allocation-free C99 core, featuring fault injection, latching monitors, safe-stop logic, requirements traceability, and automated Python–C equivalence testing.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.922006+00:00"
+        },
+        {
+          "id": "1261469122",
+          "name": "muchengracedriver/awesome-requirements-writer",
+          "kind": "repository",
+          "url": "https://github.com/muchengracedriver/awesome-requirements-writer",
+          "description": "Turn engineering intent into requirements that can be designed, reviewed, implemented, verified, and traced. Prefer precise requirements over broad product prose, and flag missing engineering inputs instead of inventing thresholds.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.922010+00:00"
+        },
+        {
+          "id": "75201735",
+          "name": "Hackingzone/winpirate",
+          "kind": "repository",
+          "url": "https://github.com/Hackingzone/winpirate",
+          "description": "to grab or steal the password of systemAutomated sticky keys hack. Post exploitation it grabs browser passwords, history, and network passwords Download git clone https://github.com/pourquoibenoit/WinPirate.git  This project is still in progress  Estimated Completion Date: soon…ish  Here’s the plan.",
+          "license": "unknown",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.922018+00:00"
+        },
+        {
+          "id": "1150661897",
+          "name": "Agile-V/agile_v_skills",
+          "kind": "repository",
+          "url": "https://github.com/Agile-V/agile_v_skills",
+          "description": "Agent Skills for traceable requirements, independent verification, human approval gates, and auditable AI-assisted engineering. Supports Claude Code, Cursor, VS Code, and GitHub Copilot; ISO 9001/27001 aligned (design phase), GxP-aware.",
+          "license": "CC-BY-SA-4.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:59.922022+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "traceability",
+      "provider": "crossref",
+      "query": "software requirements traceability link recovery",
+      "status": "ok",
+      "items": [
+        {
+          "id": "10.1109/icse-companion.2019.00087",
+          "name": "Automated Fine-Grained Requirements-to-Code Traceability Link Recovery",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icse-companion.2019.00087",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:46:59.309835+00:00"
+        },
+        {
+          "id": "10.1109/re59067.2024.00024",
+          "name": "Requirements Classification for Traceability Link Recovery",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/re59067.2024.00024",
+          "description": "IEEE · proceedings-article",
+          "license": "https://doi.org/10.15223/policy-029",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:46:59.309863+00:00"
+        },
+        {
+          "id": "10.1109/re68928.2026.00014",
+          "name": "How Requirements Quality Makes (or Breaks) Traceability Link Recovery",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/re68928.2026.00014",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:46:59.309867+00:00"
+        },
+        {
+          "id": "10.1109/icsme52107.2021.00008",
+          "name": "Improving Traceability Link Recovery Using Fine-grained Requirements-to-Code Relations",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icsme52107.2021.00008",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:46:59.309870+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "traceability",
+      "provider": "huggingface",
+      "query": "sentence-transformers",
+      "status": "ok",
+      "items": [
+        {
+          "id": "sentence-transformers/all-MiniLM-L6-v2",
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch tf rust onnx safetensors openvino bert",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:51.406956+00:00"
+        },
+        {
+          "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino bert feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:51.406995+00:00"
+        },
+        {
+          "id": "sentence-transformers/all-mpnet-base-v2",
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch onnx safetensors openvino mpnet fill-mask feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:51.407009+00:00"
+        },
+        {
+          "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "name": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino xlm-roberta feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:51.407044+00:00"
+        },
+        {
+          "id": "sentence-transformers/all-MiniLM-L12-v2",
+          "name": "sentence-transformers/all-MiniLM-L12-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch rust onnx safetensors openvino bert feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:51.407052+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "multilingual",
+      "provider": "github",
+      "query": "multilingual natural language inference",
+      "status": "ok",
+      "items": [
+        {
+          "id": "372274738",
+          "name": "sukanyabag/Detecting-Contradictions-and-Entailment-in-Multilingual-Text",
+          "kind": "repository",
+          "url": "https://github.com/sukanyabag/Detecting-Contradictions-and-Entailment-in-Multilingual-Text",
+          "description": "A case study of NLI ( Natural Language Inferencing) with Transfer Learning. Kaggle Competition Rank - 18th (Global)",
+          "license": "MIT",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:53.550115+00:00"
+        },
+        {
+          "id": "377460197",
+          "name": "KeremZaman/explaiNLI",
+          "kind": "repository",
+          "url": "https://github.com/KeremZaman/explaiNLI",
+          "description": "A Multilingual Perspective Towards the Evaluation of Attribution Methods in Natural Language Inference",
+          "license": "MIT",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:53.550145+00:00"
+        },
+        {
+          "id": "508075349",
+          "name": "youngzyx/Multilingual-Contradiction-Detection",
+          "kind": "repository",
+          "url": "https://github.com/youngzyx/Multilingual-Contradiction-Detection",
+          "description": "Natural Language Inferencing (NLI) models using BERT, XLM-RoBERTa, and LSTM.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:53.550149+00:00"
+        },
+        {
+          "id": "495343614",
+          "name": "XInfoTabS/dataset",
+          "kind": "repository",
+          "url": "https://github.com/XInfoTabS/dataset",
+          "description": "The Official dataset for \"XINFOTABS: Evaluating Multilingual Tabular Natural Language Inference\", containing tables and corresponding hypothesis in 10 languages.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:53.550152+00:00"
+        },
+        {
+          "id": "534539508",
+          "name": "THU-BPM/SoftMV",
+          "kind": "repository",
+          "url": "https://github.com/THU-BPM/SoftMV",
+          "description": "The source code of paper \"Enhancing Cross-lingual Natural Language Inference by Soft Prompting with Multilingual Verbalizer\" at ACL 2023.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:53.550154+00:00"
+        },
+        {
+          "id": "322434113",
+          "name": "D-Roberts/transformers-retrieval-ranking-nli-ECIR2021",
+          "kind": "repository",
+          "url": "https://github.com/D-Roberts/transformers-retrieval-ranking-nli-ECIR2021",
+          "description": "Multilingual retrieval, ranking and natural language inference with transformers (mBERT); PyTorch implementation code for article in European Conference on Information Retrieval (ECIR2021)",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:46:53.550156+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "multilingual",
+      "provider": "crossref",
+      "query": "multilingual natural language inference XNLI",
+      "status": "unavailable",
+      "error": "TimeoutError",
+      "items": []
+    },
+    {
+      "topic": "multilingual",
+      "provider": "huggingface",
+      "query": "multilingual nli",
+      "status": "ok",
+      "items": [
+        {
+          "id": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+          "name": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+          "kind": "model",
+          "url": "https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+          "description": "zero-shot-classification · transformers pytorch onnx safetensors xlm-roberta text-classification zero-shot-classification nli",
+          "license": "mit",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594257+00:00"
+        },
+        {
+          "id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+          "name": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+          "kind": "model",
+          "url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+          "description": "zero-shot-classification · transformers pytorch onnx safetensors deberta-v2 text-classification zero-shot-classification nli",
+          "license": "mit",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594281+00:00"
+        },
+        {
+          "id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "name": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "kind": "model",
+          "url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "description": "zero-shot-classification · transformers pytorch onnx safetensors deberta-v2 text-classification zero-shot-classification nli",
+          "license": "mit",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594295+00:00"
+        },
+        {
+          "id": "Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "name": "Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "kind": "model",
+          "url": "https://huggingface.co/Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+          "description": "zero-shot-classification · transformers.js onnx deberta-v2 text-classification zero-shot-classification base_model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 base_model:quantized:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 region:us",
+          "license": "unknown",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594300+00:00"
+        },
+        {
+          "id": "sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
+          "name": "sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
+          "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino distilbert feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594308+00:00"
+        },
+        {
+          "id": "huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic",
+          "name": "huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic",
+          "kind": "model",
+          "url": "https://huggingface.co/huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic",
+          "description": " · safetensors deberta-v2 mic test-artifact base_model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 base_model:finetune:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 region:us",
+          "license": "unknown",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594312+00:00"
+        },
+        {
+          "id": "onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX",
+          "name": "onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX",
+          "kind": "model",
+          "url": "https://huggingface.co/onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX",
+          "description": "zero-shot-classification · transformers.js onnx deberta-v2 text-classification zero-shot-classification nli pytorch multilingual",
+          "license": "mit",
+          "archived": false,
+          "topic": "multilingual",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:46:56.594318+00:00"
+        }
+      ]
+    }
+  ],
+  "rawBriefTransmitted": false
+}

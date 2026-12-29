@@ -1,0 +1,361 @@
+{
+  "scope": "Two observed runs for the same generic objective; provider status, source ID overlap and direct API identity recheck; no long-term availability guarantee or legal license opinion",
+  "checkedAt": "2026-12-28T10:45:47.255778+00:00",
+  "runs": [
+    {
+      "runId": "7bfa3406fc66",
+      "elapsedMs": 18120,
+      "queries": [
+        {
+          "topic": "dependencies",
+          "provider": "github",
+          "query": "requirements dependency detection",
+          "status": "ok",
+          "count": 8
+        },
+        {
+          "topic": "dependencies",
+          "provider": "crossref",
+          "query": "software requirements dependency detection",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "topic": "dependencies",
+          "provider": "huggingface",
+          "query": "sentence-transformers",
+          "status": "ok",
+          "count": 5
+        },
+        {
+          "topic": "traceability",
+          "provider": "github",
+          "query": "requirements traceability",
+          "status": "ok",
+          "count": 8
+        },
+        {
+          "topic": "traceability",
+          "provider": "crossref",
+          "query": "software requirements traceability link recovery",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "topic": "traceability",
+          "provider": "huggingface",
+          "query": "sentence-transformers",
+          "status": "ok",
+          "count": 5
+        }
+      ],
+      "sourceIds": [
+        "repository:1466938587",
+        "repository:372960341",
+        "repository:1339818373",
+        "paper:10.1109/icoris.2019.8874920",
+        "paper:10.1007/s00766-014-0215-x",
+        "paper:10.1109/icse-companion.2019.00087",
+        "paper:10.1016/j.infsof.2025.107702",
+        "paper:10.1109/re68928.2026.00014",
+        "paper:10.1109/icsme52107.2021.00008",
+        "paper:10.1007/s00766-008-0066-4",
+        "repository:169390622",
+        "paper:10.1109/re59067.2024.00024",
+        "repository:898539897",
+        "repository:1150661897",
+        "repository:103806131",
+        "repository:1261469122",
+        "repository:1022370012",
+        "repository:462725815",
+        "repository:117672261",
+        "repository:75201735",
+        "repository:1225932464",
+        "model:sentence-transformers/all-MiniLM-L12-v2",
+        "model:sentence-transformers/all-MiniLM-L6-v2",
+        "model:sentence-transformers/all-mpnet-base-v2",
+        "model:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model:sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+        "repository:312064079"
+      ],
+      "shortlisted": [
+        {
+          "id": "372960341",
+          "name": "awslabs/duvet",
+          "kind": "repository",
+          "url": "https://github.com/awslabs/duvet",
+          "description": "A requirements traceability tool",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T10:45:20.057762+00:00",
+          "relevance": 2,
+          "primaryAnchor": true,
+          "matchedTerms": [
+            "traceability",
+            "requirements"
+          ],
+          "disposition": "candidate",
+          "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+        },
+        {
+          "id": "10.1109/icoris.2019.8874920",
+          "name": "Requirements Dependency Graph Modeling on Software Requirements Specification Using Text Analysis",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icoris.2019.8874920",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T10:45:09.935798+00:00",
+          "relevance": 3,
+          "primaryAnchor": false,
+          "matchedTerms": [
+            "dependency",
+            "requirements",
+            "graph"
+          ],
+          "disposition": "reference only",
+          "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+        },
+        {
+          "id": "10.1109/icse-companion.2019.00087",
+          "name": "Automated Fine-Grained Requirements-to-Code Traceability Link Recovery",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icse-companion.2019.00087",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T10:45:10.636074+00:00",
+          "relevance": 2,
+          "primaryAnchor": false,
+          "matchedTerms": [
+            "traceability",
+            "requirements"
+          ],
+          "disposition": "reference only",
+          "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+        },
+        {
+          "id": "169390622",
+          "name": "OpenReqEU/dependency-detection",
+          "kind": "repository",
+          "url": "https://github.com/OpenReqEU/dependency-detection",
+          "description": "",
+          "license": "EPL-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T10:45:20.054829+00:00",
+          "relevance": 2,
+          "primaryAnchor": true,
+          "matchedTerms": [
+            "dependency",
+            "detection"
+          ],
+          "disposition": "reference only",
+          "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+        }
+      ]
+    },
+    {
+      "runId": "39d4de40e987",
+      "elapsedMs": 12365,
+      "queries": [
+        {
+          "topic": "dependencies",
+          "provider": "github",
+          "query": "requirements dependency detection",
+          "status": "ok",
+          "count": 8
+        },
+        {
+          "topic": "dependencies",
+          "provider": "crossref",
+          "query": "software requirements dependency detection",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "topic": "dependencies",
+          "provider": "huggingface",
+          "query": "sentence-transformers",
+          "status": "ok",
+          "count": 5
+        },
+        {
+          "topic": "traceability",
+          "provider": "github",
+          "query": "requirements traceability",
+          "status": "ok",
+          "count": 8
+        },
+        {
+          "topic": "traceability",
+          "provider": "crossref",
+          "query": "software requirements traceability link recovery",
+          "status": "ok",
+          "count": 4
+        },
+        {
+          "topic": "traceability",
+          "provider": "huggingface",
+          "query": "sentence-transformers",
+          "status": "ok",
+          "count": 5
+        }
+      ],
+      "sourceIds": [
+        "repository:1466938587",
+        "repository:372960341",
+        "repository:1339818373",
+        "paper:10.1109/icoris.2019.8874920",
+        "paper:10.1007/s00766-014-0215-x",
+        "paper:10.1109/icse-companion.2019.00087",
+        "paper:10.1016/j.infsof.2025.107702",
+        "paper:10.1109/re68928.2026.00014",
+        "paper:10.1109/icsme52107.2021.00008",
+        "paper:10.1007/s00766-008-0066-4",
+        "repository:169390622",
+        "paper:10.1109/re59067.2024.00024",
+        "repository:898539897",
+        "repository:1150661897",
+        "repository:103806131",
+        "repository:1261469122",
+        "repository:1022370012",
+        "repository:462725815",
+        "repository:117672261",
+        "repository:75201735",
+        "repository:1225932464",
+        "model:sentence-transformers/all-MiniLM-L12-v2",
+        "model:sentence-transformers/all-MiniLM-L6-v2",
+        "model:sentence-transformers/all-mpnet-base-v2",
+        "model:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model:sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+        "repository:312064079"
+      ],
+      "shortlisted": [
+        {
+          "id": "372960341",
+          "name": "awslabs/duvet",
+          "kind": "repository",
+          "url": "https://github.com/awslabs/duvet",
+          "description": "A requirements traceability tool",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T10:45:32.419876+00:00",
+          "relevance": 2,
+          "primaryAnchor": true,
+          "matchedTerms": [
+            "traceability",
+            "requirements"
+          ],
+          "disposition": "candidate",
+          "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+        },
+        {
+          "id": "10.1109/icoris.2019.8874920",
+          "name": "Requirements Dependency Graph Modeling on Software Requirements Specification Using Text Analysis",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icoris.2019.8874920",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T10:45:27.962365+00:00",
+          "relevance": 3,
+          "primaryAnchor": false,
+          "matchedTerms": [
+            "dependency",
+            "requirements",
+            "graph"
+          ],
+          "disposition": "reference only",
+          "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+        },
+        {
+          "id": "10.1109/icse-companion.2019.00087",
+          "name": "Automated Fine-Grained Requirements-to-Code Traceability Link Recovery",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icse-companion.2019.00087",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "traceability",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T10:45:29.428927+00:00",
+          "relevance": 2,
+          "primaryAnchor": false,
+          "matchedTerms": [
+            "traceability",
+            "requirements"
+          ],
+          "disposition": "reference only",
+          "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+        },
+        {
+          "id": "169390622",
+          "name": "OpenReqEU/dependency-detection",
+          "kind": "repository",
+          "url": "https://github.com/OpenReqEU/dependency-detection",
+          "description": "",
+          "license": "EPL-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T10:45:32.420867+00:00",
+          "relevance": 2,
+          "primaryAnchor": true,
+          "matchedTerms": [
+            "dependency",
+            "detection"
+          ],
+          "disposition": "reference only",
+          "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+        }
+      ]
+    }
+  ],
+  "overlap": 27,
+  "union": 27,
+  "jaccard": 1.0,
+  "verified": [
+    {
+      "name": "awslabs/duvet",
+      "url": "https://github.com/awslabs/duvet",
+      "identityVerified": true,
+      "declaredLicense": "Apache-2.0",
+      "observedAt": "2026-12-28T10:45:36.417863+00:00"
+    },
+    {
+      "name": "Requirements Dependency Graph Modeling on Software Requirements Specification Using Text Analysis",
+      "url": "https://doi.org/10.1109/icoris.2019.8874920",
+      "identityVerified": true,
+      "declaredLicense": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+      "observedAt": "2026-12-28T10:45:38.857322+00:00"
+    },
+    {
+      "name": "Automated Fine-Grained Requirements-to-Code Traceability Link Recovery",
+      "url": "https://doi.org/10.1109/icse-companion.2019.00087",
+      "identityVerified": true,
+      "declaredLicense": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+      "observedAt": "2026-12-28T10:45:42.784625+00:00"
+    },
+    {
+      "name": "OpenReqEU/dependency-detection",
+      "url": "https://github.com/OpenReqEU/dependency-detection",
+      "identityVerified": true,
+      "declaredLicense": "EPL-2.0",
+      "observedAt": "2026-12-28T10:45:47.255739+00:00"
+    }
+  ],
+  "queriesOk": 12,
+  "queriesTotal": 12
+}

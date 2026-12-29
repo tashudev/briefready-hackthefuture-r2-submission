@@ -1,0 +1,15 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';
+import {analyze} from '../src/engine.ts';
+import {makeSnapshot} from '../src/intelligence.ts';
+import {dossier,evidenceReceipts,riskRegister,previewRevision,decisionReport,safeCsvCell,issueDraftCsv,slackDraft} from '../src/decisionDossier.ts';
+const input='Build a website for staff. Budget $900. Deadline 2027-05-16. Add payment.';
+const a=analyze(input);
+test('all actual source receipts match exact offsets',()=>{const d=dossier(a,[]);assert.ok(d.receipts.length);assert.equal(d.verified,d.receipts.length)});
+test('forged quote fails citation QA',()=>{const r=structuredClone(a.requirements.find(x=>x.spans.length)!);r.spans[0].quote+=' fake';assert.equal(evidenceReceipts(a,r)[0].valid,false)});
+test('source mismatch and invalid offset fail closed',()=>{const r=structuredClone(a.requirements.find(x=>x.spans.length)!);r.spans[0].start=-1;assert.equal(evidenceReceipts(a,r)[0].valid,false);r.spans[0].sourceId='forged';assert.equal(evidenceReceipts(a,r)[0].valid,false)});
+test('risk register has actionable questions and no fabricated owner',()=>{const rows=riskRegister(a);assert.ok(rows.length);assert.ok(rows.every(r=>r.nextAction&&r.owner.startsWith('Unassigned')&&r.status!=='confirmed'))});
+test('revision preview finds competing budgets and dates without mutation',()=>{const before=JSON.stringify(a);const p=previewRevision(a,'Build a website for staff. Budget $1100. Deadline 2027-05-17. Add payment.');assert.ok(p.findings.conflicts>=2);assert.equal(p.scopeMutated,false);assert.equal(p.requiresHumanApproval,true);assert.equal(JSON.stringify(a),before)});
+test('scope history tracks current changes without editing saved revision',()=>{const h=[makeSnapshot(a,'1','2026-12-28T00:00:00Z')];const current=analyze(input.replace('$900','$1100'));const d=dossier(current,h);assert.equal(d.timeline.length,2);assert.ok(d.timeline[1].changes.some(x=>x.field==='budget'));assert.equal(h[0].analysis.sources[0].text,input)});
+test('report carries source offsets, explicit privacy and honest savings caveat',()=>{const x=decisionReport(a,[]);assert.match(x,/Private source excerpts/);assert.match(x,/No time or cost savings are claimed/);assert.match(x,/Source S01 line 1/)});
+test('CSV injection is neutralized and quote escaped',()=>{for(const text of ['=1+1','  +100','-cmd','@x'])assert.ok(safeCsvCell(text).startsWith('"\''));assert.equal(safeCsvCell('he said "yes"'),'"he said ""yes"""')});
+test('handoff artifacts are drafts, not transmitted',()=>{assert.match(issueDraftCsv(a),/^Summary,Description,Issue Type/);assert.match(slackDraft(a),/No issue or message has been sent/)});

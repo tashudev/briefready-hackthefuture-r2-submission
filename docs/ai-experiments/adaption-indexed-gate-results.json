@@ -1,0 +1,65 @@
+{
+  "scope": "Actual Adaption response replayed on local V2 engine; no API credential configured. No automatic ledger mutation.",
+  "clauses": [
+    {
+      "id": "C1",
+      "text": "Build an API."
+    },
+    {
+      "id": "C2",
+      "text": "We can spend up to five hundred dollars."
+    },
+    {
+      "id": "C3",
+      "text": "Bring it online as soon as practical."
+    },
+    {
+      "id": "C4",
+      "text": "Clients may add booking if necessary."
+    }
+  ],
+  "result": [
+    {
+      "clauseId": "C1",
+      "field": "deliverable",
+      "quote": "Build an API.",
+      "status": "Verified existing evidence",
+      "reason": "Existing deterministic evidence corroborated. No state change.",
+      "question": "What endpoints and authentication model are required?"
+    },
+    {
+      "clauseId": "C2",
+      "field": "budget",
+      "quote": "We can spend up to five hundred dollars.",
+      "status": "New suggestion — review manually",
+      "reason": "Model identified possible relevance; current semantic policy cannot confirm it. Numeric constraint stated",
+      "question": "Does this budget cover hosting, third-party services, and maintenance?"
+    },
+    {
+      "clauseId": "C3",
+      "field": "deadline",
+      "quote": "Bring it online as soon as practical.",
+      "status": "Unclear existing evidence",
+      "reason": "Existing deterministic evidence corroborated. No state change.",
+      "question": "What does 'as soon as practical' mean in calendar terms—days, weeks, or months?"
+    },
+    {
+      "clauseId": "C4",
+      "field": "booking",
+      "quote": "Clients may add booking if necessary.",
+      "status": "Unclear existing evidence",
+      "reason": "Existing deterministic evidence corroborated. No state change.",
+      "question": "If booking is added, should it integrate with the API or remain separate?"
+    },
+    {
+      "clauseId": "C2",
+      "field": "hosting",
+      "quote": "We can spend up to five hundred dollars.",
+      "status": "New suggestion — review manually",
+      "reason": "Model identified possible relevance; current semantic policy cannot confirm it. Budget may constrain infrastructure choices",
+      "question": "Is hosting included in the five-hundred-dollar budget, or separate?"
+    }
+  ],
+  "confirmedBefore": 1,
+  "confirmedAfter": 1
+}

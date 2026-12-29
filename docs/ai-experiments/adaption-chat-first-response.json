@@ -1,0 +1,15 @@
+{
+ "source":"[private Adaption chat session omitted]",
+ "input":"Build a website. Add booking and payments. Delivery ASAP.",
+ "provider":"Adaption web chat, specific hosted model not displayed",
+ "scope":"Fictional prompt only, observed live response; no private client text sent.",
+ "observedCandidates":[
+  {"field":"deliverable","proposed_value":"website","origin":"model","span":{"sourceId":"S01","start":6,"end":13,"quote":"Build a website. Add booking and payments. Delivery ASAP."}},
+  {"field":"booking","proposed_value":true,"origin":"model","span":{"sourceId":"S01","start":20,"end":27,"quote":"Build a website. Add booking and payments. Delivery ASAP."}},
+  {"field":"bookingType","proposed_value":null,"origin":"model","span":{"sourceId":"S01","start":20,"end":27,"quote":"Build a website. Add booking and payments. Delivery ASAP."}},
+  {"field":"payment","proposed_value":true,"origin":"model","span":{"sourceId":"S01","start":32,"end":40,"quote":"Build a website. Add booking and payments. Delivery ASAP."}},
+  {"field":"paymentMethod","proposed_value":null,"origin":"model","span":{"sourceId":"S01","start":32,"end":40,"quote":"Build a website. Add booking and payments. Delivery ASAP."}},
+  {"field":"deadline","proposed_value":"ASAP","origin":"model","span":{"sourceId":"S01","start":50,"end":54,"quote":"Build a website. Add booking and payments. Delivery ASAP."}}
+ ],
+ "finding":"Proposed_value key and offsets do not match exact full-clause assertion contract. Preserve failure; no confirmed facts are added. New architecture asks for clause IDs not offsets."
+}

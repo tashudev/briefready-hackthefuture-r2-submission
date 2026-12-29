@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {evaluateScopeBenchmark,SCOPE_FIXTURE_SHA} from '../src/scopeBenchmark.ts';
+import {createHash} from 'node:crypto';import {readFileSync} from 'node:fs';
+test('frozen fixture exact fingerprint',()=>assert.equal(createHash('sha256').update(readFileSync(new URL('../benchmarks/v18-scope-60-frozen.json',import.meta.url))).digest('hex'),SCOPE_FIXTURE_SHA));
+test('diagnostic and untouched holdout remain separate, no unsupported confirmation',()=>{for(const group of ['diagnostic','holdout'] as const){const r=evaluateScopeBenchmark(group);assert.equal(r.total,30);assert.equal(r.evidenceCorrect,30);assert.equal(r.evidenceUnsafeConfirmations,0);assert.equal(r.naiveCorrect,12);assert.equal(r.naiveUnsafeConfirmations,18);assert.ok(r.allReceiptsExact)}});

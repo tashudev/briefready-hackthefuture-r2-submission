@@ -1,0 +1,478 @@
+{
+  "plan": {
+    "topics": [
+      "dependencies",
+      "traceability"
+    ],
+    "scores": {
+      "traceability": 2,
+      "ambiguity": 0,
+      "dependencies": 2,
+      "multilingual": 0
+    },
+    "status": "ready",
+    "questions": [
+      "How can typed dependencies expose the impact of a scope change?",
+      "How can every derived statement be traced to exact source evidence?"
+    ],
+    "reason": "Only allowlisted generic topics are sent to public providers."
+  },
+  "trace": [
+    {
+      "stage": "plan",
+      "status": "ready",
+      "detail": "Only allowlisted generic topics are sent to public providers."
+    },
+    {
+      "stage": "scout",
+      "status": "live public metadata",
+      "detail": "4/6 complete provider queries; partial and unavailable queries shown separately."
+    },
+    {
+      "stage": "verify",
+      "status": "complete",
+      "detail": "19 unique metadata records inspected for relevance, declared license and archive state."
+    },
+    {
+      "stage": "evaluate",
+      "status": "evaluation required",
+      "detail": "Discovered models are not evaluated automatically. Refer to actual independent model benchmarks."
+    },
+    {
+      "stage": "recommend",
+      "status": "proposed",
+      "detail": "2 shortlisted for human inspection."
+    },
+    {
+      "stage": "approval",
+      "status": "required",
+      "detail": "No code, model or scope change executed."
+    }
+  ],
+  "queries": [
+    {
+      "topic": "dependencies",
+      "provider": "github",
+      "query": "requirements dependency detection",
+      "status": "ok",
+      "subrequests": 3,
+      "successfulSubrequests": 3,
+      "count": 8
+    },
+    {
+      "topic": "dependencies",
+      "provider": "crossref",
+      "query": "software requirements dependency detection",
+      "status": "unavailable",
+      "subrequests": 1,
+      "successfulSubrequests": 0,
+      "count": 0
+    },
+    {
+      "topic": "dependencies",
+      "provider": "huggingface",
+      "query": "sentence-transformers",
+      "status": "ok",
+      "subrequests": 1,
+      "successfulSubrequests": 1,
+      "count": 5
+    },
+    {
+      "topic": "traceability",
+      "provider": "github",
+      "query": "requirements traceability",
+      "status": "ok",
+      "subrequests": 3,
+      "successfulSubrequests": 3,
+      "count": 8
+    },
+    {
+      "topic": "traceability",
+      "provider": "crossref",
+      "query": "software requirements traceability link recovery",
+      "status": "unavailable",
+      "subrequests": 1,
+      "successfulSubrequests": 0,
+      "count": 0
+    },
+    {
+      "topic": "traceability",
+      "provider": "huggingface",
+      "query": "sentence-transformers",
+      "status": "ok",
+      "subrequests": 1,
+      "successfulSubrequests": 1,
+      "count": 5
+    }
+  ],
+  "sources": [
+    {
+      "id": "1466938587",
+      "name": "shahvatsalofficial/intentsutra-ai",
+      "kind": "repository",
+      "url": "https://github.com/shahvatsalofficial/intentsutra-ai",
+      "description": "Local-first requirements-to-evidence traceability CLI: revision-bound IDs, human approvals, hash-pinned evidence, stale-evidence detection, independent audit reports in Markdown, HTML and JSON. Zero dependencies. Not a certification.",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 3,
+      "matchedTerms": [
+        "dependencies",
+        "requirements",
+        "detection"
+      ],
+      "primaryAnchor": false,
+      "disposition": "candidate",
+      "reason": "Relevant provider metadata and permissive declared license. Inspect and pin before use."
+    },
+    {
+      "id": "372960341",
+      "name": "awslabs/duvet",
+      "kind": "repository",
+      "url": "https://github.com/awslabs/duvet",
+      "description": "A requirements traceability tool",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topic": "traceability",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.541Z",
+      "relevance": 2,
+      "matchedTerms": [
+        "traceability",
+        "requirements"
+      ],
+      "primaryAnchor": true,
+      "disposition": "candidate",
+      "reason": "Relevant provider metadata and permissive declared license. Inspect and pin before use."
+    },
+    {
+      "id": "1339818373",
+      "name": "Jaaasperr/robot-joint-control",
+      "kind": "repository",
+      "url": "https://github.com/Jaaasperr/robot-joint-control",
+      "description": "Safety-focused robot joint control demonstrator with a Python simulation and allocation-free C99 core, featuring fault injection, latching monitors, safe-stop logic, requirements traceability, and automated Python–C equivalence testing.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "traceability",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.541Z",
+      "relevance": 2,
+      "matchedTerms": [
+        "traceability",
+        "requirements"
+      ],
+      "primaryAnchor": false,
+      "disposition": "candidate",
+      "reason": "Relevant provider metadata and permissive declared license. Inspect and pin before use."
+    },
+    {
+      "id": "169390622",
+      "name": "OpenReqEU/dependency-detection",
+      "kind": "repository",
+      "url": "https://github.com/OpenReqEU/dependency-detection",
+      "description": "",
+      "license": "EPL-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 2,
+      "matchedTerms": [
+        "dependency",
+        "detection"
+      ],
+      "primaryAnchor": true,
+      "disposition": "reference only",
+      "reason": "Unknown or restricted license, or insufficient evidence. No code import."
+    },
+    {
+      "id": "898539897",
+      "name": "ardoco/ardoco",
+      "kind": "repository",
+      "url": "https://github.com/ardoco/ardoco",
+      "description": "Mono Repo: Contains core, tlr, and inconsistency detection",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 1,
+      "matchedTerms": [
+        "detection"
+      ],
+      "primaryAnchor": true,
+      "disposition": "reference only",
+      "reason": "Unknown or restricted license, or insufficient evidence. No code import."
+    },
+    {
+      "id": "1150661897",
+      "name": "Agile-V/agile_v_skills",
+      "kind": "repository",
+      "url": "https://github.com/Agile-V/agile_v_skills",
+      "description": "Agent Skills for traceable requirements, independent verification, human approval gates, and auditable AI-assisted engineering. Supports Claude Code, Cursor, VS Code, and GitHub Copilot; ISO 9001/27001 aligned (design phase), GxP-aware.",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topic": "traceability",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.541Z",
+      "relevance": 1,
+      "matchedTerms": [
+        "requirements"
+      ],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "103806131",
+      "name": "dipankarsk/Feature-Selection-Hybrid",
+      "kind": "repository",
+      "url": "https://github.com/dipankarsk/Feature-Selection-Hybrid",
+      "description": "Intrusion Detection is a technique to identify the abnormal behavior of system due to attack. The unusual behavior of the environment is then identified and steps are taken and methods are formed to classify and recognize attacks. Data set containing a number of records sometimes may decrease the cl",
+      "license": "unknown",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 1,
+      "matchedTerms": [
+        "detection"
+      ],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "1261469122",
+      "name": "muchengracedriver/awesome-requirements-writer",
+      "kind": "repository",
+      "url": "https://github.com/muchengracedriver/awesome-requirements-writer",
+      "description": "Turn engineering intent into requirements that can be designed, reviewed, implemented, verified, and traced. Prefer precise requirements over broad product prose, and flag missing engineering inputs instead of inventing thresholds.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "traceability",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.541Z",
+      "relevance": 1,
+      "matchedTerms": [
+        "requirements"
+      ],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "1022370012",
+      "name": "Sbatchu1901/Emotion_Detection",
+      "kind": "repository",
+      "url": "https://github.com/Sbatchu1901/Emotion_Detection",
+      "description": "This project, \"Text-Based Mood Detection Using Machine Learning and Emotion Identification\", analyzes and predicts emotions from text inputs using advanced machine learning techniques. The project includes several components, such as Jupyter notebooks, a Streamlit-based web application, and a requir",
+      "license": "unknown",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 1,
+      "matchedTerms": [
+        "detection"
+      ],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "462725815",
+      "name": "Cashcoin123/Cashcoin123",
+      "kind": "repository",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "description": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What is an Application Card?  <!-- Do not modify this text.-->  GitHub’s application and platform cards are intended to help you understand how ",
+      "license": "unknown",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "117672261",
+      "name": "ginking/archimedes-1",
+      "kind": "repository",
+      "url": "https://github.com/ginking/archimedes-1",
+      "description": "Archimedes 1 is a bot based sentient based trader, heavily influenced on forked existing bots, with a few enhancements here or there, this was completed to understand how the bots worked to roll the forward in our own manner to our own complete ai based trading system (Archimedes 2:0)   This bot wat",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "75201735",
+      "name": "Hackingzone/winpirate",
+      "kind": "repository",
+      "url": "https://github.com/Hackingzone/winpirate",
+      "description": "to grab or steal the password of systemAutomated sticky keys hack. Post exploitation it grabs browser passwords, history, and network passwords Download git clone https://github.com/pourquoibenoit/WinPirate.git  This project is still in progress  Estimated Completion Date: soon…ish  Here’s the plan.",
+      "license": "unknown",
+      "archived": false,
+      "topic": "traceability",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.541Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "1225932464",
+      "name": "responsibleai/ASSERT",
+      "kind": "repository",
+      "url": "https://github.com/responsibleai/ASSERT",
+      "description": "Requirement-driven evaluation harness for AI agents and LLM applications. Generate behavior-specific test cases, run them against any target (hosted models, callable wrappers, OTel-traced agents), and inspect local-first artifacts.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "traceability",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.541Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "sentence-transformers/all-MiniLM-L12-v2",
+      "name": "sentence-transformers/all-MiniLM-L12-v2",
+      "kind": "model",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2",
+      "description": "sentence-similarity · sentence-transformers pytorch rust onnx safetensors openvino bert feature-extraction",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T11:06:34.644Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "kind": "model",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "description": "sentence-similarity · sentence-transformers pytorch tf rust onnx safetensors openvino bert",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T11:06:34.644Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "name": "sentence-transformers/all-mpnet-base-v2",
+      "kind": "model",
+      "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "description": "sentence-similarity · sentence-transformers pytorch onnx safetensors openvino mpnet fill-mask feature-extraction",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T11:06:34.644Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "kind": "model",
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino bert feature-extraction",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T11:06:34.644Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "name": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "kind": "model",
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino xlm-roberta feature-extraction",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T11:06:34.644Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    },
+    {
+      "id": "312064079",
+      "name": "sunilkumarmaurya786693/Intelligence-traffic-monitoring-system",
+      "kind": "repository",
+      "url": "https://github.com/sunilkumarmaurya786693/Intelligence-traffic-monitoring-system",
+      "description": "# Intelligence traffic monitoring system  ### About Due to a huge number of vehicles ,very busy road and parking which may not be possible manually as a human being, tends to get fatigued due to monotonous nature of the job and they cannot keep track of the vehicles when there are multiple vehicles ",
+      "license": "MIT",
+      "archived": false,
+      "topic": "dependencies",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T11:06:38.513Z",
+      "relevance": 0,
+      "matchedTerms": [],
+      "primaryAnchor": false,
+      "disposition": "rejected",
+      "reason": "Insufficient metadata relevance."
+    }
+  ],
+  "selected": [
+    "169390622",
+    "372960341"
+  ],
+  "models": [],
+  "questions": [
+    "How can typed dependencies expose the impact of a scope change?",
+    "How can every derived statement be traced to exact source evidence?"
+  ],
+  "state": "approval required",
+  "scopeMutated": false,
+  "rawBriefTransmitted": false,
+  "mode": "live public metadata",
+  "runId": "824e7c34-9242-486b-a466-00cb58701a5c",
+  "ablation": {
+    "unfilteredScouting": 19,
+    "prequalified": 3,
+    "evaluationRequired": 0,
+    "referenceOnly": 2,
+    "rejected": 14,
+    "note": "Metadata filtering only; not a measured business impact."
+  }
+}

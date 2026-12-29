@@ -1,0 +1,4 @@
+import {analyze} from '../src/engine.ts';import fs from 'node:fs';
+const rows=JSON.parse(fs.readFileSync(new URL('../docs/release-review/fresh-audit.json',import.meta.url),'utf8'));let n=0;const mismatches=[];
+for(const x of rows){const r=analyze(x.text);for(const [field,expected] of Object.entries(x.labels)){n++;const observed=r.requirements.find(r=>r.id===field)?.status??'missing';if(observed!==expected)mismatches.push({id:x.id,field,expected,observed})}}
+const result={scope:'Diagnostic rerun of the frozen team-authored challenge after the calendar validity fix; not independent real-world validation.',briefs:rows.length,labels:n,matched:n-mismatches.length,mismatches};fs.writeFileSync(new URL('../docs/release-review/fresh-audit-diagnostic.json',import.meta.url),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));if(mismatches.length)process.exitCode=1;

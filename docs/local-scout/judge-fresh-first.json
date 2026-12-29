@@ -1,0 +1,7 @@
+{
+ "source":"Build a website for clinic staff. 3 pages: home, services and bookings. Add appointment booking and payment. Payment method UPI. Our funding envelope has not been agreed yet. Deadline 2027-05-16. Hosting on Vercel. Client supplies content. Acceptance criteria: staff can create appointments and receive confirmation.",
+ "originalObserved":"Local scout before targeted guard suggested refund policy from the clause Payment method UPI.; unrelated policy suggestion, caught before release. It also correctly identified budget from Our funding envelope has not been agreed yet. Human review only; no false confirmation.",
+ "expectedBudgetSuggestion":"Our funding envelope has not been agreed yet.",
+ "expectedNotSuggest":["Payment method UPI.","Add appointment booking and payment."],
+ "scope":"New team-authored fictional clinic request; observed issue retained. Not real client or user study."
+}

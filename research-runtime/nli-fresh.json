@@ -1,0 +1,14 @@
+[
+ ["contradiction","Exactly three payment options are required.","Exactly five payment options are required."],
+ ["entailment","Launch is scheduled for 12 January 2027.","The launch date is January 12, 2027."],
+ ["neutral","A budget may be approved next week.","The final price is approved today."],
+ ["contradiction","The app will support offline syncing.","Offline syncing must not be included."],
+ ["entailment","Customers can cancel bookings.","Booking cancellations are allowed."],
+ ["neutral","The project has a cancellation policy.","The cancellation cutoff is 24 hours."],
+ ["contradiction","रिफंड सात दिनों में होगा।","रिफंड पंद्रह दिनों में होगा।"],
+ ["entailment","केवल कर्मचारी रिकॉर्ड देख सकते हैं।","सामान्य ग्राहक रिकॉर्ड नहीं देख सकते।"],
+ ["neutral","बजट अभी तय नहीं हुआ।","होस्टिंग AWS पर होगी।"],
+ ["contradiction","Project me payments allowed hain.","Project me payments allowed nahi hain."],
+ ["entailment","Delivery 2027-01-12 ko hogi.","Project 12 January 2027 ko deliver hoga."],
+ ["neutral","App ke liye hosting chahiye.","Client ne budget approve kar diya."]
+]

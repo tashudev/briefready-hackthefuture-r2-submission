@@ -1,0 +1,129 @@
+{
+  "scope": "48 original cases (diagnostic re-run after first audit); labels only for listed slots. Author/team-created, not independent external validation. Baseline is a naive confirmed-on-keyword ablation, not an LLM comparison. No claims of production adoption.",
+  "fixtureSha256": "275465c202668b047598b23913f421905f67c296c7d2851f60e6e336a13801e4",
+  "fixtures": 48,
+  "baseline": {
+    "labeledCells": 174,
+    "accuracy": 0.8103448275862069,
+    "unsupportedConfirmed": 33,
+    "predictedConfirmed": 146,
+    "unsupportedRate": 0.22602739726027396,
+    "missingRecall": 1,
+    "missingFound": 28,
+    "missingTotal": 28,
+    "macroF1": 0.6241956241956242,
+    "classMetrics": [
+      {
+        "label": "confirmed",
+        "tp": 113,
+        "fp": 33,
+        "fn": 0,
+        "f1": 0.8725868725868726
+      },
+      {
+        "label": "unclear",
+        "tp": 0,
+        "fp": 0,
+        "fn": 33,
+        "f1": 0
+      },
+      {
+        "label": "missing",
+        "tp": 28,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1
+      }
+    ]
+  },
+  "verified": {
+    "labeledCells": 174,
+    "accuracy": 0.9942528735632183,
+    "unsupportedConfirmed": 0,
+    "predictedConfirmed": 112,
+    "unsupportedRate": 0,
+    "missingRecall": 1,
+    "missingFound": 28,
+    "missingTotal": 28,
+    "macroF1": 0.993543394140409,
+    "classMetrics": [
+      {
+        "label": "confirmed",
+        "tp": 112,
+        "fp": 0,
+        "fn": 1,
+        "f1": 0.9955555555555555
+      },
+      {
+        "label": "unclear",
+        "tp": 33,
+        "fp": 1,
+        "fn": 0,
+        "f1": 0.9850746268656716
+      },
+      {
+        "label": "missing",
+        "tp": 28,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1
+      }
+    ]
+  },
+  "exactQuoteChecks": {
+    "valid": 116,
+    "total": 116
+  },
+  "maxQuestions": 5,
+  "exceptions": 0,
+  "latency": {
+    "p50Ms": 0.17825099999998884,
+    "p95Ms": 1.873215000000016,
+    "maxMs": 17.15133399999999
+  },
+  "sizeTests": [
+    {
+      "characters": 100,
+      "p50Ms": 0.08447799999999006,
+      "p95Ms": 0.28436200000001577
+    },
+    {
+      "characters": 500,
+      "p50Ms": 0.752492999999987,
+      "p95Ms": 1.206513000000001
+    },
+    {
+      "characters": 1000,
+      "p50Ms": 1.9770330000000058,
+      "p95Ms": 7.391683999999998
+    },
+    {
+      "characters": 3000,
+      "p50Ms": 15.513396999999998,
+      "p95Ms": 21.991647
+    },
+    {
+      "characters": 6000,
+      "p50Ms": 57.12757199999987,
+      "p95Ms": 73.93866400000002
+    },
+    {
+      "characters": 12000,
+      "p50Ms": 241.31318100000044,
+      "p95Ms": 280.1205289999998
+    }
+  ],
+  "failures": [
+    {
+      "fixture": "H39",
+      "field": "content",
+      "expected": "confirmed",
+      "observed": "unclear"
+    }
+  ],
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64"
+  }
+}

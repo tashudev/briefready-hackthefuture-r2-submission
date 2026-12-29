@@ -1,0 +1,24 @@
+{
+  "name": "briefready",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test tests/engine.test.ts tests/intelligence.test.ts tests/aiGate.test.ts tests/provider.test.mjs tests/localScout.test.ts tests/final-recovery.test.ts tests/decision-dossier.test.ts tests/project-memory.test.mjs tests/research-hosted.test.mjs tests/v17-winner-audit.test.ts tests/hosted-critic.test.mjs tests/evidence-passport.test.ts tests/v18-scope-benchmark.test.ts tests/final-safety.test.ts",
+    "benchmark": "node --experimental-strip-types tests/benchmark.ts",
+    "verify": "node scripts/evaluate.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.23",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.8.3",
+    "vite": "6.4.6"
+  }
+}

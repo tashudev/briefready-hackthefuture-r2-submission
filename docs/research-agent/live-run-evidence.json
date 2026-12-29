@@ -1,0 +1,816 @@
+{
+  "plan": {
+    "topics": [
+      "multilingual",
+      "ambiguity"
+    ],
+    "questions": [
+      "Which multilingual inference approach adds value without unsafe confirmations?",
+      "Which method detects missing, uncertain or conflicting requirements?"
+    ],
+    "status": "ready",
+    "scores": {
+      "traceability": 0,
+      "ambiguity": 1,
+      "dependencies": 0,
+      "multilingual": 3
+    },
+    "reason": "Local topic matching; only allowlisted topic IDs are sent to the scout."
+  },
+  "trace": [
+    {
+      "stage": "plan",
+      "status": "ready",
+      "detail": "Local topic matching; only allowlisted topic IDs are sent to the scout."
+    },
+    {
+      "stage": "scout",
+      "status": "live public metadata",
+      "detail": "6/6 provider queries completed; generic topic requests only."
+    },
+    {
+      "stage": "verify",
+      "status": "complete",
+      "detail": "34 unique records checked for topic relevance, lifecycle and declared license; 'candidate' is not code approval."
+    },
+    {
+      "stage": "evaluate",
+      "status": "partial evidence",
+      "detail": "Historical measured local results kept separate by task. Newly discovered models require actual rerun on the frozen benchmark."
+    },
+    {
+      "stage": "recommend",
+      "status": "proposed",
+      "detail": "5 evidence-backed candidates for human inspection. No new model or imported algorithm selected as production-ready."
+    },
+    {
+      "stage": "approval",
+      "status": "required",
+      "detail": "Inspect candidate source/license and benchmark before approving an implementation plan. No project edits performed."
+    }
+  ],
+  "queries": [
+    {
+      "topic": "multilingual",
+      "provider": "github",
+      "query": "multilingual natural language inference",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "topic": "multilingual",
+      "provider": "crossref",
+      "query": "multilingual natural language inference XNLI",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "topic": "multilingual",
+      "provider": "huggingface",
+      "query": "multilingual nli",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "topic": "ambiguity",
+      "provider": "github",
+      "query": "requirements ambiguity",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "topic": "ambiguity",
+      "provider": "crossref",
+      "query": "natural language software requirements ambiguity detection",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "topic": "ambiguity",
+      "provider": "huggingface",
+      "query": "natural language inference",
+      "status": "ok",
+      "count": 5
+    }
+  ],
+  "sources": [
+    {
+      "id": "322434113",
+      "name": "D-Roberts/transformers-retrieval-ranking-nli-ECIR2021",
+      "kind": "repository",
+      "url": "https://github.com/D-Roberts/transformers-retrieval-ranking-nli-ECIR2021",
+      "description": "Multilingual retrieval, ranking and natural language inference with transformers (mBERT); PyTorch implementation code for article in European Conference on Information Retrieval (ECIR2021)",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:10.977586+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "nli",
+        "natural language inference"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "377460197",
+      "name": "KeremZaman/explaiNLI",
+      "kind": "repository",
+      "url": "https://github.com/KeremZaman/explaiNLI",
+      "description": "A Multilingual Perspective Towards the Evaluation of Attribution Methods in Natural Language Inference",
+      "license": "MIT",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:10.977574+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "nli",
+        "natural language inference"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "1211129614",
+      "name": "RohSungKyun/jibuff",
+      "kind": "repository",
+      "url": "https://github.com/RohSungKyun/jibuff",
+      "description": "Absorb the jitter in your requirements. A spec-first workflow harness that buffers ambiguity before it reaches your AI coding agent.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179144+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "ambiguity",
+        "requirements"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "372274738",
+      "name": "sukanyabag/Detecting-Contradictions-and-Entailment-in-Multilingual-Text",
+      "kind": "repository",
+      "url": "https://github.com/sukanyabag/Detecting-Contradictions-and-Entailment-in-Multilingual-Text",
+      "description": "A case study of NLI ( Natural Language Inferencing) with Transfer Learning. Kaggle Competition Rank - 18th (Global)",
+      "license": "MIT",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:10.977548+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "nli"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "534539508",
+      "name": "THU-BPM/SoftMV",
+      "kind": "repository",
+      "url": "https://github.com/THU-BPM/SoftMV",
+      "description": "The source code of paper \"Enhancing Cross-lingual Natural Language Inference by Soft Prompting with Multilingual Verbalizer\" at ACL 2023.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:10.977584+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "natural language inference"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "495343614",
+      "name": "XInfoTabS/dataset",
+      "kind": "repository",
+      "url": "https://github.com/XInfoTabS/dataset",
+      "description": "The Official dataset for \"XINFOTABS: Evaluating Multilingual Tabular Natural Language Inference\", containing tables and corresponding hypothesis in 10 languages.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:10.977582+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "natural language inference"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "508075349",
+      "name": "youngzyx/Multilingual-Contradiction-Detection",
+      "kind": "repository",
+      "url": "https://github.com/youngzyx/Multilingual-Contradiction-Detection",
+      "description": "Natural Language Inferencing (NLI) models using BERT, XLM-RoBERTa, and LSTM.",
+      "license": "MIT",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:10.977579+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "nli"
+      ],
+      "disposition": "candidate",
+      "reason": "Relevant public metadata and permissive license; inspect code and pin the version before reuse."
+    },
+    {
+      "id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "name": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "kind": "model",
+      "url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "description": "zero-shot-classification · transformers pytorch onnx safetensors deberta-v2 text-classification zero-shot-classification nli",
+      "license": "mit",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290753+00:00",
+      "relevance": 4,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "xnli",
+        "nli",
+        "zero-shot"
+      ],
+      "disposition": "evaluation required",
+      "reason": "License metadata permits consideration, but model has not passed this project benchmark."
+    },
+    {
+      "id": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+      "name": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+      "kind": "model",
+      "url": "https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+      "description": "zero-shot-classification · transformers pytorch onnx safetensors xlm-roberta text-classification zero-shot-classification nli",
+      "license": "mit",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290714+00:00",
+      "relevance": 4,
+      "primaryAnchor": true,
+      "matchedTerms": [
+        "multilingual",
+        "xnli",
+        "nli",
+        "zero-shot"
+      ],
+      "disposition": "evaluation required",
+      "reason": "License metadata permits consideration, but model has not passed this project benchmark."
+    },
+    {
+      "id": "onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX",
+      "name": "onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX",
+      "kind": "model",
+      "url": "https://huggingface.co/onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX",
+      "description": "zero-shot-classification · transformers.js onnx deberta-v2 text-classification zero-shot-classification nli pytorch multilingual",
+      "license": "mit",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290805+00:00",
+      "relevance": 4,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "xnli",
+        "nli",
+        "zero-shot"
+      ],
+      "disposition": "evaluation required",
+      "reason": "License metadata permits consideration, but model has not passed this project benchmark."
+    },
+    {
+      "id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+      "name": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+      "kind": "model",
+      "url": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+      "description": "zero-shot-classification · transformers pytorch onnx safetensors deberta-v2 text-classification zero-shot-classification nli",
+      "license": "mit",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290740+00:00",
+      "relevance": 3,
+      "primaryAnchor": true,
+      "matchedTerms": [
+        "xnli",
+        "nli",
+        "zero-shot"
+      ],
+      "disposition": "evaluation required",
+      "reason": "License metadata permits consideration, but model has not passed this project benchmark."
+    },
+    {
+      "id": "sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
+      "name": "sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
+      "kind": "model",
+      "url": "https://huggingface.co/sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
+      "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino distilbert feature-extraction",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290792+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "nli",
+        "sentence-transformer"
+      ],
+      "disposition": "evaluation required",
+      "reason": "License metadata permits consideration, but model has not passed this project benchmark."
+    },
+    {
+      "id": "Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "name": "Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "kind": "model",
+      "url": "https://huggingface.co/Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "description": "zero-shot-classification · transformers.js onnx deberta-v2 text-classification zero-shot-classification base_model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 base_model:quantized:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 region:us",
+      "license": "unknown",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290757+00:00",
+      "relevance": 4,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "xnli",
+        "nli",
+        "zero-shot"
+      ],
+      "disposition": "reference only",
+      "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+    },
+    {
+      "id": "10.65091/icicset.v3i1.72",
+      "name": "Evaluating Parameter-Efficient Fine-Tuning for Cross-Lingual Natural Language Inference: A Case Study on Nepali XNLI",
+      "kind": "paper",
+      "url": "https://doi.org/10.65091/icicset.v3i1.72",
+      "description": "Nepal College of Information Technology · journal-article",
+      "license": "unknown",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:13.147024+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "xnli",
+        "nli",
+        "natural language inference"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic",
+      "name": "huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic",
+      "kind": "model",
+      "url": "https://huggingface.co/huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic",
+      "description": " · safetensors deberta-v2 mic test-artifact base_model:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 base_model:finetune:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7 region:us",
+      "license": "unknown",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:13.290799+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "xnli",
+        "nli"
+      ],
+      "disposition": "reference only",
+      "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+    },
+    {
+      "id": "10.21203/rs.3.rs-4329843/v1",
+      "name": "Myanmar XNLI: Building a Dataset and Exploring Low-resource Approaches to Natural Language Inference with Myanmar",
+      "kind": "paper",
+      "url": "https://doi.org/10.21203/rs.3.rs-4329843/v1",
+      "description": "Springer Science and Business Media LLC · posted-content",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:13.146989+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "xnli",
+        "nli",
+        "natural language inference"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "10.1007/s10579-025-09844-1",
+      "name": "Myanmar XNLI: building a dataset and exploring low-resource approaches to natural language inference with Myanmar",
+      "kind": "paper",
+      "url": "https://doi.org/10.1007/s10579-025-09844-1",
+      "description": "Springer Science and Business Media LLC · journal-article",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:13.147015+00:00",
+      "relevance": 3,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "xnli",
+        "nli",
+        "natural language inference"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "10.18653/v1/2022.emnlp-main.101",
+      "name": "A Multilingual Perspective Towards the Evaluation of Attribution Methods in Natural Language Inference",
+      "kind": "paper",
+      "url": "https://doi.org/10.18653/v1/2022.emnlp-main.101",
+      "description": "Association for Computational Linguistics · proceedings-article",
+      "license": "unknown",
+      "archived": false,
+      "topic": "multilingual",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:13.147021+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "multilingual",
+        "natural language inference"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "10.1007/978-3-642-14192-8_21",
+      "name": "Ambiguity in Natural Language Software Requirements: A Case Study",
+      "kind": "paper",
+      "url": "https://doi.org/10.1007/978-3-642-14192-8_21",
+      "description": "Springer Berlin Heidelberg · book-chapter",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:15.451420+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "ambiguity",
+        "requirements"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "92332425",
+      "name": "atbcb/ICTTestingBaseline",
+      "kind": "repository",
+      "url": "https://github.com/atbcb/ICTTestingBaseline",
+      "description": "Baseline tests reduce ambiguity, increase consistency of results, and emphasize testing of the methods and techniques that can reliably meet the Section 508 ICT Accessibility requirements, given the current state and compatibility of underlying technologies.",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179140+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "ambiguity",
+        "requirements"
+      ],
+      "disposition": "reference only",
+      "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+    },
+    {
+      "id": "10.1109/icdim.2011.6093363",
+      "name": "Minimizing ambiguity in natural language software requirements specification",
+      "kind": "paper",
+      "url": "https://doi.org/10.1109/icdim.2011.6093363",
+      "description": "IEEE · proceedings-article",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:15.451417+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "ambiguity",
+        "requirements"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "10.22215/etd/2025-16872",
+      "name": "Multi-Label Ambiguity Detection in Software Requirements using Language Models",
+      "kind": "paper",
+      "url": "https://doi.org/10.22215/etd/2025-16872",
+      "description": "Carleton University · dissertation",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:15.451395+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "ambiguity",
+        "requirements"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "10.1007/s10515-021-00291-0",
+      "name": "Natural language ambiguity resolution by intelligent semantic annotation of software requirements",
+      "kind": "paper",
+      "url": "https://doi.org/10.1007/s10515-021-00291-0",
+      "description": "Springer Science and Business Media LLC · journal-article",
+      "license": "https://www.springer.com/tdm",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Crossref",
+      "observedAt": "2026-12-28T09:50:15.451423+00:00",
+      "relevance": 2,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "ambiguity",
+        "requirements"
+      ],
+      "disposition": "reference only",
+      "reason": "Bibliographic metadata verified; full method and reuse rights need review before adapting."
+    },
+    {
+      "id": "1094902861",
+      "name": "jonase-eldho/nlp_assignment",
+      "kind": "repository",
+      "url": "https://github.com/jonase-eldho/nlp_assignment",
+      "description": "NLP Assignment 1 – Passive Voice and Modal Detection in SRS Documents",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179131+00:00",
+      "relevance": 1,
+      "primaryAnchor": true,
+      "matchedTerms": [
+        "nlp"
+      ],
+      "disposition": "reference only",
+      "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+    },
+    {
+      "id": "165048774",
+      "name": "OpenReqEU/prs-improving-requirements-quality",
+      "kind": "repository",
+      "url": "https://github.com/OpenReqEU/prs-improving-requirements-quality",
+      "description": "",
+      "license": "EPL-2.0",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179105+00:00",
+      "relevance": 1,
+      "primaryAnchor": true,
+      "matchedTerms": [
+        "requirements"
+      ],
+      "disposition": "reference only",
+      "reason": "License is unknown or not on the conservative reuse allowlist; no imported code or weights."
+    },
+    {
+      "id": "1341548340",
+      "name": "bydtesla1609/intent-debugger",
+      "kind": "repository",
+      "url": "https://github.com/bydtesla1609/intent-debugger",
+      "description": "Turn vague product or feature ideas into clear, checkable requirements before planning or coding—mapping rough descriptions to professional terms, exposing ambiguities, and aligning goals, flows, and boundaries. 这是一个需求澄清 Skill：把说不清的想法整理成一份清晰、可核对的需求清单，在执行任务前对齐目标、流程与边界等。",
+      "license": "MIT",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179137+00:00",
+      "relevance": 1,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "requirements"
+      ],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "1193464731",
+      "name": "fangz-cs/ClarifyCodeBench",
+      "kind": "repository",
+      "url": "https://github.com/fangz-cs/ClarifyCodeBench",
+      "description": "Interactive benchmark for evaluating LLMs on clarifying ambiguous code requirements. Paper: arXiv:2607.00711",
+      "license": "MIT",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179146+00:00",
+      "relevance": 1,
+      "primaryAnchor": false,
+      "matchedTerms": [
+        "requirements"
+      ],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "autoevaluate/natural-language-inference",
+      "name": "autoevaluate/natural-language-inference",
+      "kind": "model",
+      "url": "https://huggingface.co/autoevaluate/natural-language-inference",
+      "description": "text-classification · transformers pytorch tensorboard distilbert text-classification generated_from_trainer dataset:glue license:apache-2.0",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:08.860736+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "autoevaluate/natural-language-inference-not-evaluated",
+      "name": "autoevaluate/natural-language-inference-not-evaluated",
+      "kind": "model",
+      "url": "https://huggingface.co/autoevaluate/natural-language-inference-not-evaluated",
+      "description": "text-classification · transformers pytorch tensorboard distilbert text-classification generated_from_trainer dataset:glue license:apache-2.0",
+      "license": "apache-2.0",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:08.860697+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "462725815",
+      "name": "Cashcoin123/Cashcoin123",
+      "kind": "repository",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "description": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What is an Application Card?  <!-- Do not modify this text.-->  GitHub’s application and platform cards are intended to help you understand how ",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179142+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "345634228",
+      "name": "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
+      "kind": "repository",
+      "url": "https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
+      "description": "NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are looking for the current season's FTC SDK software, please visit the new and permanent home of the public FTC SDK:  FtcRobotController repository  Welcome! This GitHub repository contains th",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "GitHub",
+      "observedAt": "2026-12-28T09:50:18.179135+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "GAIR/rst-natural-language-inference-11b",
+      "name": "GAIR/rst-natural-language-inference-11b",
+      "kind": "model",
+      "url": "https://huggingface.co/GAIR/rst-natural-language-inference-11b",
+      "description": " · transformers pytorch t5 text2text-generation arxiv:2206.11147 license:afl-3.0 text-generation-inference endpoints_compatible",
+      "license": "afl-3.0",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:08.860745+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-16000Token",
+      "name": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-16000Token",
+      "kind": "model",
+      "url": "https://huggingface.co/nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-16000Token",
+      "description": "text-classification · transformers pytorch bert text-classification text-embeddings-inference endpoints_compatible region:us",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:08.860751+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    },
+    {
+      "id": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-44000Token",
+      "name": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-44000Token",
+      "kind": "model",
+      "url": "https://huggingface.co/nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-44000Token",
+      "description": "text-classification · transformers pytorch bert text-classification text-embeddings-inference endpoints_compatible region:us",
+      "license": "unknown",
+      "archived": false,
+      "topic": "ambiguity",
+      "provider": "Hugging Face",
+      "observedAt": "2026-12-28T09:50:08.860760+00:00",
+      "relevance": 0,
+      "primaryAnchor": false,
+      "matchedTerms": [],
+      "disposition": "rejected",
+      "reason": "Insufficient objective matches in provider metadata; inspect only if new evidence emerges."
+    }
+  ],
+  "selected": [
+    "322434113",
+    "10.65091/icicset.v3i1.72",
+    "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+    "1094902861",
+    "10.1007/978-3-642-14192-8_21"
+  ],
+  "models": [
+    {
+      "model": "Original local TF-IDF",
+      "task": "multilingual field suggestion",
+      "correct": 6,
+      "total": 16,
+      "status": "historical measured; synthetic"
+    },
+    {
+      "model": "Unicode local TF-IDF",
+      "task": "multilingual field suggestion",
+      "correct": 16,
+      "total": 16,
+      "status": "historical measured; synthetic"
+    },
+    {
+      "model": "External MiniLM int8",
+      "task": "NLI sentence-pair classification",
+      "correct": 10,
+      "total": 18,
+      "status": "historical measured; different task; advisory only"
+    }
+  ],
+  "questions": [
+    "Which multilingual inference approach adds value without unsafe confirmations?",
+    "Which method detects missing, uncertain or conflicting requirements?"
+  ],
+  "state": "approval required",
+  "scopeMutated": false,
+  "rawBriefTransmitted": false,
+  "mode": "live public metadata",
+  "runId": "1ea0f3aeacbf",
+  "ablation": {
+    "unfilteredScouting": 34,
+    "prequalified": 7,
+    "evaluationRequired": 5,
+    "referenceOnly": 13,
+    "rejected": 9,
+    "note": "Counts describe verification filtering, not a measured business impact."
+  }
+}

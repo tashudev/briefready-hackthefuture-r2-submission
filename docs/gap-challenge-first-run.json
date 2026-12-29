@@ -1,0 +1,20 @@
+{
+  "scope": "Targeted team-authored post-fix challenge. Includes known regressions and new variants; not independent held-out evidence.",
+  "briefs": 12,
+  "total": 19,
+  "failures": [
+    {
+      "id": "g03",
+      "field": "auth",
+      "expected": {
+        "status": "confirmed",
+        "excluded": true
+      },
+      "observed": {
+        "status": "confirmed",
+        "excluded": false
+      }
+    }
+  ],
+  "passed": 18
+}

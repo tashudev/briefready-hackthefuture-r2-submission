@@ -1,0 +1,2 @@
+# Local PostgreSQL RLS proof
+Run from project root: create a disposable directory, install `@electric-sql/pglite@0.6.4` into it, copy `supabase/tests/postgres-isolation-local.mjs` alongside its node_modules, then execute `node <temp>/postgres-isolation-local.mjs "$PWD"`. No application dependency or hosted database changes. Test-only auth.uid claim shim, actual PostgreSQL roles, migration, RLS and foreign-key cascade. Local report: test-results/postgres-isolation-local.json. Live Supabase Auth, network, quotas and deployed configuration are outside this scope.

@@ -1,0 +1,575 @@
+{
+  "status": "post-fix diagnostic rerun; not untouched holdout",
+  "fixtureSha256": "b5fc1423e1d62a738efae6bc756026a3fda8e340b1c0d2ff9542c06fb1e7d7a1",
+  "engineSha256": "69e5a02d85cb76f1f1fbf583986a76187a55e7e4729a133b6ac374538ebe8ddd",
+  "count": 45,
+  "pass": 45,
+  "spanCount": 75,
+  "spanFail": 0,
+  "results": [
+    {
+      "id": "J01",
+      "details": [
+        {
+          "field": "deliverable",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Build a mobile app for warehouse dispatchers."
+          ]
+        },
+        {
+          "field": "budget",
+          "wanted": "unresolved",
+          "actual": "missing",
+          "ok": true,
+          "quote": []
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 2,
+      "spanFail": 0
+    },
+    {
+      "id": "J02",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Final budget ₹35,000."
+          ]
+        },
+        {
+          "field": "deadline",
+          "wanted": "unresolved",
+          "actual": "missing",
+          "ok": true,
+          "quote": []
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 3,
+      "spanFail": 0
+    },
+    {
+      "id": "J03",
+      "details": [
+        {
+          "field": "deadline",
+          "wanted": "unresolved",
+          "actual": "missing",
+          "ok": true,
+          "quote": []
+        },
+        {
+          "field": "budget",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "INR 75,000 is our agreed budget."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J04",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "₹18,000 is the budget, excluding GST."
+          ]
+        },
+        {
+          "field": "payment",
+          "wanted": "excluded",
+          "actual": "excluded",
+          "ok": true,
+          "quote": [
+            "No payment integration is required"
+          ]
+        },
+        {
+          "field": "contact",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "add contact form."
+          ]
+        },
+        {
+          "field": "contactDestination",
+          "wanted": "unresolved",
+          "actual": "missing",
+          "ok": true,
+          "quote": []
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J05",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Budget अभी तय नहीं है, लगभग ₹25000."
+          ]
+        },
+        {
+          "field": "deadline",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Deadline 2027-09-25."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [
+        "English-first analysis: non-English source wording may be missed. Verify every relevant decision manually; a missing field is not proof the client omitted it."
+      ],
+      "spanCount": 3,
+      "spanFail": 0
+    },
+    {
+      "id": "J06",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Budget ₹25,000 hai, lekin final nahi hai."
+          ]
+        },
+        {
+          "field": "deadline",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Deadline 2027-11-01."
+          ]
+        },
+        {
+          "field": "output",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Export CSV."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J07",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "No fixed budget."
+          ]
+        },
+        {
+          "field": "auth",
+          "wanted": "excluded",
+          "actual": "excluded",
+          "ok": true,
+          "quote": [
+            "Do not add login"
+          ]
+        },
+        {
+          "field": "offline",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "include offline support."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 6,
+      "spanFail": 0
+    },
+    {
+      "id": "J08",
+      "details": [
+        {
+          "field": "payment",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Payment integration could be included depending on client approval."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J09",
+      "details": [
+        {
+          "field": "booking",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Build a booking app for members.",
+            "Appointment booking is included."
+          ]
+        },
+        {
+          "field": "bookingType",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Appointment booking is included."
+          ]
+        },
+        {
+          "field": "bookingCancellation",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Cancellation policy: to be confirmed by the clinic."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 6,
+      "spanFail": 0
+    },
+    {
+      "id": "J10",
+      "details": [
+        {
+          "field": "paymentMethod",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Payment method UPI or card"
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J11",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Budget ₹50,000.",
+            "Budget ₹65,000."
+          ]
+        },
+        {
+          "field": "deadline",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Deadline 2027-08-12."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 3,
+      "spanFail": 0
+    },
+    {
+      "id": "J12",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "unresolved",
+          "actual": "missing",
+          "ok": true,
+          "quote": []
+        },
+        {
+          "field": "deadline",
+          "wanted": "unresolved",
+          "actual": "missing",
+          "ok": true,
+          "quote": []
+        },
+        {
+          "field": "contact",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Acceptance criteria: staff can submit the contact form."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [
+        "Instruction-like text was treated as untrusted source data; no commands were executed."
+      ],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J13",
+      "details": [
+        {
+          "field": "payment",
+          "wanted": "excluded",
+          "actual": "excluded",
+          "ok": true,
+          "quote": [
+            "No payment is required"
+          ]
+        },
+        {
+          "field": "booking",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "cancellation policy applies to appointment booking."
+          ]
+        },
+        {
+          "field": "bookingCancellation",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "cancellation policy applies to appointment booking.",
+            "Cancellations are allowed up to 48 hours before."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 7,
+      "spanFail": 0
+    },
+    {
+      "id": "J14",
+      "details": [
+        {
+          "field": "performance",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Performance target TBD."
+          ]
+        },
+        {
+          "field": "budget",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Budget ₹60,000."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 3,
+      "spanFail": 0
+    },
+    {
+      "id": "J15",
+      "details": [
+        {
+          "field": "acceptance",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "The actual acceptance test will be decided later."
+          ]
+        },
+        {
+          "field": "content",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Client supplies images."
+          ]
+        },
+        {
+          "field": "hosting",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Hosting on Vercel."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 4,
+      "spanFail": 0
+    },
+    {
+      "id": "J16",
+      "details": [
+        {
+          "field": "deadline",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Deadline 2027-02-29."
+          ]
+        },
+        {
+          "field": "auth",
+          "wanted": "unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "Authentication only if approved by management."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 3,
+      "spanFail": 0
+    },
+    {
+      "id": "J17",
+      "details": [
+        {
+          "field": "auth",
+          "wanted": "excluded-or-unresolved",
+          "actual": "unclear",
+          "ok": true,
+          "quote": [
+            "हमें अभी login नहीं चाहिए."
+          ]
+        },
+        {
+          "field": "booking",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Add appointment booking."
+          ]
+        },
+        {
+          "field": "deadline",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Deadline 2027-06-30."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [
+        "English-first analysis: non-English source wording may be missed. Verify every relevant decision manually; a missing field is not proof the client omitted it."
+      ],
+      "spanCount": 5,
+      "spanFail": 0
+    },
+    {
+      "id": "J18",
+      "details": [
+        {
+          "field": "budget",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Budget 40,000 rupees."
+          ]
+        },
+        {
+          "field": "deadline",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "No fixed deadline."
+          ]
+        },
+        {
+          "field": "output",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "Export PDF."
+          ]
+        },
+        {
+          "field": "language",
+          "wanted": "confirmed",
+          "actual": "confirmed",
+          "ok": true,
+          "quote": [
+            "English and Hindi are required."
+          ]
+        }
+      ],
+      "readiness": "Blocked",
+      "warnings": [],
+      "spanCount": 6,
+      "spanFail": 0
+    }
+  ]
+}

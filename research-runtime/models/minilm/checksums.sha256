@@ -1,0 +1,3 @@
+55614f3c7da74184742eaa0006b978744437aa91de9ba4913db42f94d7844a8f  research-runtime/models/minilm/model.onnx
+d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd  research-runtime/models/minilm/tokenizer.json
+3ebbbdf3c3803649b49715fd169207c0f42c4250dfea5dd304b1d8b8f745852a  research-runtime/models/minilm/config.json

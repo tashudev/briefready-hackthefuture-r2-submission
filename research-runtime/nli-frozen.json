@@ -1,0 +1,20 @@
+[
+ ["contradiction","The agreed budget is exactly $500.","The agreed budget is exactly $800."],
+ ["entailment","The project budget is exactly $500.","The agreed project budget is $500."],
+ ["neutral","The budget is $500.","The project will use React."],
+ ["contradiction","The product must include payments.","Payments must not be included in the product."],
+ ["entailment","The product must not include payments.","Payments are excluded."],
+ ["neutral","Payment is included.","The refund window is seven days."],
+ ["contradiction","The deadline is May 16, 2027.","The deadline is May 17, 2027."],
+ ["neutral","The client may approve a budget of $500.","The client has approved the budget."],
+ ["contradiction","बजट ठीक ५० हजार रुपये है।","बजट ठीक ६० हजार रुपये है।"],
+ ["entailment","वेबसाइट में पेमेंट नहीं होगा।","पेमेंट फीचर शामिल नहीं है।"],
+ ["neutral","ग्राहक ने बुकिंग शामिल करने को कहा।","रिफंड की अवधि सात दिन है।"],
+ ["contradiction","Booking cancel karna allowed hai.","Booking cancellation bilkul allowed nahi hai."],
+ ["entailment","Project ko Vercel par host karna hai.","Hosting Vercel par hogi."],
+ ["neutral","Hosting AWS par hogi.","Budget abhi decide nahi hua."],
+ ["neutral","The customer asked for a public website.","The developer approved public release."],
+ ["contradiction","The app must work without an internet connection.","Offline access is explicitly excluded."],
+ ["entailment","Only authorized staff can access records.","Unauthorized people cannot access records."],
+ ["neutral","The project involves hospital appointments.","The customer has approved its price."]
+]

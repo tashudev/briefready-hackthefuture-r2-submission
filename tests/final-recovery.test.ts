@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {analyze} from '../src/engine.ts';import {evaluateArena,judgeRun} from '../src/proofArena.ts';import {compareDecisionSources} from '../src/decisionProof.ts';import {UNIVERSE_EXAMPLE,judgeMission,focusedPath} from '../src/mission.ts';import fixtures from './recovery-hard-frozen.json' with {type:'json'};
+for(const [field,expected,text] of fixtures)test('fresh adversarial '+text,()=>{const a=analyze(text);const r=a.requirements.find(r=>r.id===field);assert.equal(r?.excluded?'excluded':r?.status??'missing',expected)});
+test('actual challenge returns thirty checked labels',()=>assert.equal(evaluateArena().verified,30));
+test('source pair numeric conflict exact receipt',()=>{const r=compareDecisionSources('Budget $500.','Budget $800.');assert.equal(r.conflicts,1);assert.equal(r.findings[0].left[0].quote,'Budget $500.');assert.equal(r.scopeMutated,false)});
+test('source pair dates compare correctly',()=>assert.equal(compareDecisionSources('The deadline is May 16, 2027.','The deadline is May 17, 2027.').conflicts,1));
+test('opposite feature inclusion conflicts',()=>assert.equal(compareDecisionSources('Add payment.','Payments must not be included.').conflicts,1));
+test('silence does not imply contradiction',()=>assert.equal(compareDecisionSources('Add payment.','Hosting on AWS.').conflicts,0));
+test('scenario metrics and original immutability',()=>{const a=analyze(UNIVERSE_EXAMPLE.baseline),before=JSON.stringify(a);const r=judgeMission(a,UNIVERSE_EXAMPLE.request,UNIVERSE_EXAMPLE.alternative);assert.equal(r.comparison.requested.after.blockers,3);assert.equal(r.comparison.alternative.after.blockers,0);assert.equal(JSON.stringify(a),before);assert.equal(r.scopeMutated,false)});
+test('connected path does not leak into unrelated branches',()=>{const e=[{from:'center',to:'a',type:'diff' as const},{from:'center',to:'b',type:'diff' as const},{from:'a',to:'child',type:'dependency' as const}];assert.equal(focusedPath(e,'a').has('b'),false);assert.equal(focusedPath(e,'a').has('child'),true)});
+test('research metadata does not send brief',()=>{const x=judgeRun('Budget TBD. Build a website.');assert.equal(x.research.rawBriefTransmitted,false);assert.equal(x.scopeMutated,false)});

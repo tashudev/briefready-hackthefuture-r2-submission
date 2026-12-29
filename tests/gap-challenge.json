@@ -1,0 +1,14 @@
+[
+ {"id":"g01","text":"Build an API. No payments, add booking.","expected":{"booking":{"status":"confirmed","excluded":false},"payment":{"status":"confirmed","excluded":true}}},
+ {"id":"g02","text":"Build a website. Add booking and no payment.","expected":{"booking":{"status":"confirmed","excluded":false},"payment":{"status":"confirmed","excluded":true}}},
+ {"id":"g03","text":"Build a website. We do not need login, but add contact form.","expected":{"auth":{"status":"confirmed","excluded":true},"contact":{"status":"confirmed","excluded":false}}},
+ {"id":"g04","text":"Build an API. No authentication or tracking.","expected":{"auth":{"status":"confirmed","excluded":true}}},
+ {"id":"g05","text":"Build a website. We may need payment, and add booking.","expected":{"payment":{"status":"unclear","excluded":false},"booking":{"status":"unclear","excluded":false}}},
+ {"id":"g06","text":"Build an app. Deadline 2027-02-29.","expected":{"deadline":{"status":"unclear","excluded":false}}},
+ {"id":"g07","text":"Build an app. Deadline 2028-02-29.","expected":{"deadline":{"status":"confirmed","excluded":false}}},
+ {"id":"g08","text":"Build a dashboard. Budget £300. Budget £400.","expected":{"budget":{"status":"unclear","excluded":false}}},
+ {"id":"g09","text":"Build a website. Login is not required, add contact form.","expected":{"auth":{"status":"confirmed","excluded":true},"contact":{"status":"confirmed","excluded":false}}},
+ {"id":"g10","text":"Build an API. No fixed deadline. No fixed budget.","expected":{"deadline":{"status":"confirmed","excluded":false},"budget":{"status":"confirmed","excluded":false}}},
+ {"id":"g11","text":"Build a website. Payment method TBD. Customers need payment.","expected":{"payment":{"status":"confirmed","excluded":false},"paymentMethod":{"status":"unclear","excluded":false}}},
+ {"id":"g12","text":"Build a dashboard. Budget is ₹5000 if possible.","expected":{"budget":{"status":"unclear","excluded":false}}}
+]

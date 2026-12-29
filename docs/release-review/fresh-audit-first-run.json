@@ -1,0 +1,20 @@
+{
+  "scope": "New team-authored challenge set frozen before first run; not independent real-user validation. Unchanged engine. First result retained.",
+  "briefs": 12,
+  "labels": 30,
+  "matched": 28,
+  "mismatches": [
+    {
+      "id": "FRESH-01",
+      "field": "deadline",
+      "expected": "unclear",
+      "observed": "confirmed"
+    },
+    {
+      "id": "FRESH-02",
+      "field": "deadline",
+      "expected": "unclear",
+      "observed": "confirmed"
+    }
+  ]
+}

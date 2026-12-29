@@ -1,0 +1,12 @@
+{
+ "source":"[private Adaption chat session omitted]",
+ "scope":"Second live Adaption web chat response, synthetic brief only, guided clause-ID protocol. Model ID not shown in web chat.",
+ "input":"Build an API. We can spend up to five hundred dollars. Bring it online as soon as practical. Clients may add booking if necessary.",
+ "proposals":[
+  {"clauseId":"C1","field":"deliverable","reason":"Explicit project type","question":"What endpoints and authentication model are required?"},
+  {"clauseId":"C2","field":"budget","reason":"Numeric constraint stated","question":"Does this budget cover hosting, third-party services, and maintenance?"},
+  {"clauseId":"C3","field":"deadline","reason":"Temporal constraint with qualifier","question":"What does 'as soon as practical' mean in calendar terms—days, weeks, or months?"},
+  {"clauseId":"C4","field":"booking","reason":"Optional feature with conditional language","question":"If booking is added, should it integrate with the API or remain separate?"},
+  {"clauseId":"C2","field":"hosting","reason":"Budget may constrain infrastructure choices","question":"Is hosting included in the five-hundred-dollar budget, or separate?"}
+ ]
+}

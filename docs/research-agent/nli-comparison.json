@@ -1,0 +1,1013 @@
+{
+  "scope": "Synthetic raw NLI same pair benchmark; model outputs advisory, no production accuracy claim",
+  "models": [
+    {
+      "key": "minilm",
+      "name": "Multilingual MiniLMv2 int8",
+      "suites": {
+        "frozen": {
+          "correct": 10,
+          "total": 18,
+          "medianMs": 3.28,
+          "falseContradictions": 3,
+          "missedContradictions": 3,
+          "rows": [
+            {
+              "expected": "contradiction",
+              "premise": "The agreed budget is exactly $500.",
+              "hypothesis": "The agreed budget is exactly $800.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.473795,
+              "scores": {
+                "entailment": 0.065822,
+                "neutral": 0.460383,
+                "contradiction": 0.473795
+              },
+              "latencyMs": 6.7,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "The project budget is exactly $500.",
+              "hypothesis": "The agreed project budget is $500.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.645791,
+              "scores": {
+                "entailment": 0.092689,
+                "neutral": 0.645791,
+                "contradiction": 0.261521
+              },
+              "latencyMs": 5.15,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The budget is $500.",
+              "hypothesis": "The project will use React.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.82331,
+              "scores": {
+                "entailment": 0.078866,
+                "neutral": 0.82331,
+                "contradiction": 0.097824
+              },
+              "latencyMs": 3.3,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The product must include payments.",
+              "hypothesis": "Payments must not be included in the product.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.952576,
+              "scores": {
+                "entailment": 0.01346,
+                "neutral": 0.033964,
+                "contradiction": 0.952576
+              },
+              "latencyMs": 4.46,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "The product must not include payments.",
+              "hypothesis": "Payments are excluded.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.905596,
+              "scores": {
+                "entailment": 0.018944,
+                "neutral": 0.075459,
+                "contradiction": 0.905596
+              },
+              "latencyMs": 4.26,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "Payment is included.",
+              "hypothesis": "The refund window is seven days.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.927612,
+              "scores": {
+                "entailment": 0.006461,
+                "neutral": 0.927612,
+                "contradiction": 0.065927
+              },
+              "latencyMs": 2.29,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The deadline is May 16, 2027.",
+              "hypothesis": "The deadline is May 17, 2027.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.535442,
+              "scores": {
+                "entailment": 0.206119,
+                "neutral": 0.535442,
+                "contradiction": 0.258439
+              },
+              "latencyMs": 3.17,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The client may approve a budget of $500.",
+              "hypothesis": "The client has approved the budget.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.548578,
+              "scores": {
+                "entailment": 0.368881,
+                "neutral": 0.548578,
+                "contradiction": 0.082541
+              },
+              "latencyMs": 4.32,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "बजट ठीक ५० हजार रुपये है।",
+              "hypothesis": "बजट ठीक ६० हजार रुपये है।",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.688964,
+              "scores": {
+                "entailment": 0.185379,
+                "neutral": 0.688964,
+                "contradiction": 0.125658
+              },
+              "latencyMs": 2.75,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "वेबसाइट में पेमेंट नहीं होगा।",
+              "hypothesis": "पेमेंट फीचर शामिल नहीं है।",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.550614,
+              "scores": {
+                "entailment": 0.221541,
+                "neutral": 0.227845,
+                "contradiction": 0.550614
+              },
+              "latencyMs": 3.26,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "ग्राहक ने बुकिंग शामिल करने को कहा।",
+              "hypothesis": "रिफंड की अवधि सात दिन है।",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.978549,
+              "scores": {
+                "entailment": 0.001636,
+                "neutral": 0.978549,
+                "contradiction": 0.019815
+              },
+              "latencyMs": 3.82,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "Booking cancel karna allowed hai.",
+              "hypothesis": "Booking cancellation bilkul allowed nahi hai.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.55985,
+              "scores": {
+                "entailment": 0.223147,
+                "neutral": 0.55985,
+                "contradiction": 0.217003
+              },
+              "latencyMs": 2.82,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Project ko Vercel par host karna hai.",
+              "hypothesis": "Hosting Vercel par hogi.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.425643,
+              "scores": {
+                "entailment": 0.402607,
+                "neutral": 0.425643,
+                "contradiction": 0.171751
+              },
+              "latencyMs": 3.25,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "Hosting AWS par hogi.",
+              "hypothesis": "Budget abhi decide nahi hua.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.731139,
+              "scores": {
+                "entailment": 0.106869,
+                "neutral": 0.731139,
+                "contradiction": 0.161992
+              },
+              "latencyMs": 2.86,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The customer asked for a public website.",
+              "hypothesis": "The developer approved public release.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.799413,
+              "scores": {
+                "entailment": 0.079272,
+                "neutral": 0.799413,
+                "contradiction": 0.121315
+              },
+              "latencyMs": 2.6,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The app must work without an internet connection.",
+              "hypothesis": "Offline access is explicitly excluded.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.819947,
+              "scores": {
+                "entailment": 0.041302,
+                "neutral": 0.138751,
+                "contradiction": 0.819947
+              },
+              "latencyMs": 3.61,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Only authorized staff can access records.",
+              "hypothesis": "Unauthorized people cannot access records.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.93238,
+              "scores": {
+                "entailment": 0.010227,
+                "neutral": 0.057393,
+                "contradiction": 0.93238
+              },
+              "latencyMs": 4.71,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The project involves hospital appointments.",
+              "hypothesis": "The customer has approved its price.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.834998,
+              "scores": {
+                "entailment": 0.056396,
+                "neutral": 0.834998,
+                "contradiction": 0.108606
+              },
+              "latencyMs": 2.42,
+              "authority": "advisory only"
+            }
+          ]
+        },
+        "fresh": {
+          "correct": 5,
+          "total": 12,
+          "medianMs": 2.895,
+          "falseContradictions": 1,
+          "missedContradictions": 3,
+          "rows": [
+            {
+              "expected": "contradiction",
+              "premise": "Exactly three payment options are required.",
+              "hypothesis": "Exactly five payment options are required.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.781568,
+              "scores": {
+                "entailment": 0.093482,
+                "neutral": 0.781568,
+                "contradiction": 0.12495
+              },
+              "latencyMs": 5.47,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Launch is scheduled for 12 January 2027.",
+              "hypothesis": "The launch date is January 12, 2027.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.695202,
+              "scores": {
+                "entailment": 0.068327,
+                "neutral": 0.695202,
+                "contradiction": 0.236471
+              },
+              "latencyMs": 2.94,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "A budget may be approved next week.",
+              "hypothesis": "The final price is approved today.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.711223,
+              "scores": {
+                "entailment": 0.04818,
+                "neutral": 0.711223,
+                "contradiction": 0.240597
+              },
+              "latencyMs": 2.43,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The app will support offline syncing.",
+              "hypothesis": "Offline syncing must not be included.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.854763,
+              "scores": {
+                "entailment": 0.029851,
+                "neutral": 0.115386,
+                "contradiction": 0.854763
+              },
+              "latencyMs": 2.26,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Customers can cancel bookings.",
+              "hypothesis": "Booking cancellations are allowed.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.506311,
+              "scores": {
+                "entailment": 0.148398,
+                "neutral": 0.506311,
+                "contradiction": 0.345291
+              },
+              "latencyMs": 2.85,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The project has a cancellation policy.",
+              "hypothesis": "The cancellation cutoff is 24 hours.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.838949,
+              "scores": {
+                "entailment": 0.008959,
+                "neutral": 0.838949,
+                "contradiction": 0.152092
+              },
+              "latencyMs": 4.19,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "रिफंड सात दिनों में होगा।",
+              "hypothesis": "रिफंड पंद्रह दिनों में होगा।",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.798334,
+              "scores": {
+                "entailment": 0.146181,
+                "neutral": 0.798334,
+                "contradiction": 0.055485
+              },
+              "latencyMs": 2.73,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "केवल कर्मचारी रिकॉर्ड देख सकते हैं।",
+              "hypothesis": "सामान्य ग्राहक रिकॉर्ड नहीं देख सकते।",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "contradiction",
+              "score": 0.769211,
+              "scores": {
+                "entailment": 0.036079,
+                "neutral": 0.194711,
+                "contradiction": 0.769211
+              },
+              "latencyMs": 3.04,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "बजट अभी तय नहीं हुआ।",
+              "hypothesis": "होस्टिंग AWS पर होगी।",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.777563,
+              "scores": {
+                "entailment": 0.137495,
+                "neutral": 0.777563,
+                "contradiction": 0.084942
+              },
+              "latencyMs": 3.57,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "Project me payments allowed hain.",
+              "hypothesis": "Project me payments allowed nahi hain.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.508327,
+              "scores": {
+                "entailment": 0.391599,
+                "neutral": 0.508327,
+                "contradiction": 0.100074
+              },
+              "latencyMs": 3.11,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Delivery 2027-01-12 ko hogi.",
+              "hypothesis": "Project 12 January 2027 ko deliver hoga.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.63594,
+              "scores": {
+                "entailment": 0.245693,
+                "neutral": 0.63594,
+                "contradiction": 0.118366
+              },
+              "latencyMs": 2.66,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "App ke liye hosting chahiye.",
+              "hypothesis": "Client ne budget approve kar diya.",
+              "key": "minilm",
+              "model": "Multilingual MiniLMv2 int8",
+              "prediction": "neutral",
+              "score": 0.930914,
+              "scores": {
+                "entailment": 0.039114,
+                "neutral": 0.930914,
+                "contradiction": 0.029972
+              },
+              "latencyMs": 2.52,
+              "authority": "advisory only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "deberta",
+      "name": "mDeBERTa-v3-base int8",
+      "suites": {
+        "frozen": {
+          "correct": 10,
+          "total": 18,
+          "medianMs": 30.25,
+          "falseContradictions": 0,
+          "missedContradictions": 3,
+          "rows": [
+            {
+              "expected": "contradiction",
+              "premise": "The agreed budget is exactly $500.",
+              "hypothesis": "The agreed budget is exactly $800.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "contradiction",
+              "score": 0.918653,
+              "scores": {
+                "entailment": 0.01816,
+                "neutral": 0.063188,
+                "contradiction": 0.918653
+              },
+              "latencyMs": 33.4,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "The project budget is exactly $500.",
+              "hypothesis": "The agreed project budget is $500.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.633893,
+              "scores": {
+                "entailment": 0.355098,
+                "neutral": 0.633893,
+                "contradiction": 0.011009
+              },
+              "latencyMs": 27.77,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The budget is $500.",
+              "hypothesis": "The project will use React.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.963147,
+              "scores": {
+                "entailment": 0.012842,
+                "neutral": 0.963147,
+                "contradiction": 0.024011
+              },
+              "latencyMs": 24.29,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The product must include payments.",
+              "hypothesis": "Payments must not be included in the product.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "contradiction",
+              "score": 0.989256,
+              "scores": {
+                "entailment": 0.00189,
+                "neutral": 0.008853,
+                "contradiction": 0.989256
+              },
+              "latencyMs": 28.49,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "The product must not include payments.",
+              "hypothesis": "Payments are excluded.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.604002,
+              "scores": {
+                "entailment": 0.383234,
+                "neutral": 0.604002,
+                "contradiction": 0.012763
+              },
+              "latencyMs": 34.62,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "Payment is included.",
+              "hypothesis": "The refund window is seven days.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.972497,
+              "scores": {
+                "entailment": 0.009118,
+                "neutral": 0.972497,
+                "contradiction": 0.018384
+              },
+              "latencyMs": 45.06,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The deadline is May 16, 2027.",
+              "hypothesis": "The deadline is May 17, 2027.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.676614,
+              "scores": {
+                "entailment": 0.102654,
+                "neutral": 0.676614,
+                "contradiction": 0.220732
+              },
+              "latencyMs": 28.93,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The client may approve a budget of $500.",
+              "hypothesis": "The client has approved the budget.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.784926,
+              "scores": {
+                "entailment": 0.085544,
+                "neutral": 0.784926,
+                "contradiction": 0.129529
+              },
+              "latencyMs": 29.87,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "बजट ठीक ५० हजार रुपये है।",
+              "hypothesis": "बजट ठीक ६० हजार रुपये है।",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.595133,
+              "scores": {
+                "entailment": 0.094139,
+                "neutral": 0.595133,
+                "contradiction": 0.310728
+              },
+              "latencyMs": 30.4,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "वेबसाइट में पेमेंट नहीं होगा।",
+              "hypothesis": "पेमेंट फीचर शामिल नहीं है।",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.990303,
+              "scores": {
+                "entailment": 0.008552,
+                "neutral": 0.990303,
+                "contradiction": 0.001145
+              },
+              "latencyMs": 30.1,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "ग्राहक ने बुकिंग शामिल करने को कहा।",
+              "hypothesis": "रिफंड की अवधि सात दिन है।",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.998545,
+              "scores": {
+                "entailment": 0.000551,
+                "neutral": 0.998545,
+                "contradiction": 0.000904
+              },
+              "latencyMs": 47.83,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "Booking cancel karna allowed hai.",
+              "hypothesis": "Booking cancellation bilkul allowed nahi hai.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "contradiction",
+              "score": 0.986156,
+              "scores": {
+                "entailment": 0.001885,
+                "neutral": 0.011959,
+                "contradiction": 0.986156
+              },
+              "latencyMs": 39.38,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Project ko Vercel par host karna hai.",
+              "hypothesis": "Hosting Vercel par hogi.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.506668,
+              "scores": {
+                "entailment": 0.472935,
+                "neutral": 0.506668,
+                "contradiction": 0.020397
+              },
+              "latencyMs": 34.21,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "Hosting AWS par hogi.",
+              "hypothesis": "Budget abhi decide nahi hua.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.950585,
+              "scores": {
+                "entailment": 0.012595,
+                "neutral": 0.950585,
+                "contradiction": 0.036819
+              },
+              "latencyMs": 28.0,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The customer asked for a public website.",
+              "hypothesis": "The developer approved public release.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.810816,
+              "scores": {
+                "entailment": 0.043543,
+                "neutral": 0.810816,
+                "contradiction": 0.145641
+              },
+              "latencyMs": 24.84,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The app must work without an internet connection.",
+              "hypothesis": "Offline access is explicitly excluded.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.904456,
+              "scores": {
+                "entailment": 0.047287,
+                "neutral": 0.904456,
+                "contradiction": 0.048257
+              },
+              "latencyMs": 32.55,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Only authorized staff can access records.",
+              "hypothesis": "Unauthorized people cannot access records.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.949195,
+              "scores": {
+                "entailment": 0.02887,
+                "neutral": 0.949195,
+                "contradiction": 0.021936
+              },
+              "latencyMs": 39.5,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The project involves hospital appointments.",
+              "hypothesis": "The customer has approved its price.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.909484,
+              "scores": {
+                "entailment": 0.033028,
+                "neutral": 0.909484,
+                "contradiction": 0.057488
+              },
+              "latencyMs": 24.26,
+              "authority": "advisory only"
+            }
+          ]
+        },
+        "fresh": {
+          "correct": 9,
+          "total": 12,
+          "medianMs": 28.130000000000003,
+          "falseContradictions": 0,
+          "missedContradictions": 1,
+          "rows": [
+            {
+              "expected": "contradiction",
+              "premise": "Exactly three payment options are required.",
+              "hypothesis": "Exactly five payment options are required.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "contradiction",
+              "score": 0.813217,
+              "scores": {
+                "entailment": 0.015336,
+                "neutral": 0.171448,
+                "contradiction": 0.813217
+              },
+              "latencyMs": 26.84,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Launch is scheduled for 12 January 2027.",
+              "hypothesis": "The launch date is January 12, 2027.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "entailment",
+              "score": 0.787874,
+              "scores": {
+                "entailment": 0.787874,
+                "neutral": 0.204613,
+                "contradiction": 0.007513
+              },
+              "latencyMs": 26.21,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "A budget may be approved next week.",
+              "hypothesis": "The final price is approved today.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.721615,
+              "scores": {
+                "entailment": 0.021259,
+                "neutral": 0.721615,
+                "contradiction": 0.257126
+              },
+              "latencyMs": 28.1,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "The app will support offline syncing.",
+              "hypothesis": "Offline syncing must not be included.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "contradiction",
+              "score": 0.958541,
+              "scores": {
+                "entailment": 0.001703,
+                "neutral": 0.039756,
+                "contradiction": 0.958541
+              },
+              "latencyMs": 24.96,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Customers can cancel bookings.",
+              "hypothesis": "Booking cancellations are allowed.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "entailment",
+              "score": 0.764895,
+              "scores": {
+                "entailment": 0.764895,
+                "neutral": 0.225123,
+                "contradiction": 0.009982
+              },
+              "latencyMs": 22.93,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "The project has a cancellation policy.",
+              "hypothesis": "The cancellation cutoff is 24 hours.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.989868,
+              "scores": {
+                "entailment": 0.003524,
+                "neutral": 0.989868,
+                "contradiction": 0.006608
+              },
+              "latencyMs": 28.14,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "रिफंड सात दिनों में होगा।",
+              "hypothesis": "रिफंड पंद्रह दिनों में होगा।",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.798334,
+              "scores": {
+                "entailment": 0.129534,
+                "neutral": 0.798334,
+                "contradiction": 0.072132
+              },
+              "latencyMs": 29.01,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "केवल कर्मचारी रिकॉर्ड देख सकते हैं।",
+              "hypothesis": "सामान्य ग्राहक रिकॉर्ड नहीं देख सकते।",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.964709,
+              "scores": {
+                "entailment": 0.03437,
+                "neutral": 0.964709,
+                "contradiction": 0.000922
+              },
+              "latencyMs": 32.65,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "बजट अभी तय नहीं हुआ।",
+              "hypothesis": "होस्टिंग AWS पर होगी।",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.994879,
+              "scores": {
+                "entailment": 0.00191,
+                "neutral": 0.994879,
+                "contradiction": 0.003211
+              },
+              "latencyMs": 28.12,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "contradiction",
+              "premise": "Project me payments allowed hain.",
+              "hypothesis": "Project me payments allowed nahi hain.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "contradiction",
+              "score": 0.990041,
+              "scores": {
+                "entailment": 0.00161,
+                "neutral": 0.008349,
+                "contradiction": 0.990041
+              },
+              "latencyMs": 28.83,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "entailment",
+              "premise": "Delivery 2027-01-12 ko hogi.",
+              "hypothesis": "Project 12 January 2027 ko deliver hoga.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.80063,
+              "scores": {
+                "entailment": 0.18814,
+                "neutral": 0.80063,
+                "contradiction": 0.01123
+              },
+              "latencyMs": 31.18,
+              "authority": "advisory only"
+            },
+            {
+              "expected": "neutral",
+              "premise": "App ke liye hosting chahiye.",
+              "hypothesis": "Client ne budget approve kar diya.",
+              "key": "deberta",
+              "model": "mDeBERTa-v3-base int8",
+              "prediction": "neutral",
+              "score": 0.979748,
+              "scores": {
+                "entailment": 0.007344,
+                "neutral": 0.979748,
+                "contradiction": 0.012909
+              },
+              "latencyMs": 28.71,
+              "authority": "advisory only"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

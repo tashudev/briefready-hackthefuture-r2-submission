@@ -1,0 +1,463 @@
+{
+  "mode": "live public metadata",
+  "observedAt": "2026-12-28T09:47:16.831949+00:00",
+  "queries": [
+    {
+      "topic": "ambiguity",
+      "provider": "github",
+      "query": "requirements ambiguity",
+      "status": "ok",
+      "items": [
+        {
+          "id": "165048774",
+          "name": "OpenReqEU/prs-improving-requirements-quality",
+          "kind": "repository",
+          "url": "https://github.com/OpenReqEU/prs-improving-requirements-quality",
+          "description": "",
+          "license": "EPL-2.0",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220849+00:00"
+        },
+        {
+          "id": "1094902861",
+          "name": "jonase-eldho/nlp_assignment",
+          "kind": "repository",
+          "url": "https://github.com/jonase-eldho/nlp_assignment",
+          "description": "NLP Assignment 1 – Passive Voice and Modal Detection in SRS Documents",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220878+00:00"
+        },
+        {
+          "id": "345634228",
+          "name": "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
+          "kind": "repository",
+          "url": "https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
+          "description": "NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are looking for the current season's FTC SDK software, please visit the new and permanent home of the public FTC SDK:  FtcRobotController repository  Welcome! This GitHub repository contains th",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220883+00:00"
+        },
+        {
+          "id": "1341548340",
+          "name": "bydtesla1609/intent-debugger",
+          "kind": "repository",
+          "url": "https://github.com/bydtesla1609/intent-debugger",
+          "description": "Turn vague product or feature ideas into clear, checkable requirements before planning or coding—mapping rough descriptions to professional terms, exposing ambiguities, and aligning goals, flows, and boundaries. 这是一个需求澄清 Skill：把说不清的想法整理成一份清晰、可核对的需求清单，在执行任务前对齐目标、流程与边界等。",
+          "license": "MIT",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220886+00:00"
+        },
+        {
+          "id": "92332425",
+          "name": "atbcb/ICTTestingBaseline",
+          "kind": "repository",
+          "url": "https://github.com/atbcb/ICTTestingBaseline",
+          "description": "Baseline tests reduce ambiguity, increase consistency of results, and emphasize testing of the methods and techniques that can reliably meet the Section 508 ICT Accessibility requirements, given the current state and compatibility of underlying technologies.",
+          "license": "NOASSERTION",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220888+00:00"
+        },
+        {
+          "id": "462725815",
+          "name": "Cashcoin123/Cashcoin123",
+          "kind": "repository",
+          "url": "https://github.com/Cashcoin123/Cashcoin123",
+          "description": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What is an Application Card?  <!-- Do not modify this text.-->  GitHub’s application and platform cards are intended to help you understand how ",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220891+00:00"
+        },
+        {
+          "id": "1211129614",
+          "name": "RohSungKyun/jibuff",
+          "kind": "repository",
+          "url": "https://github.com/RohSungKyun/jibuff",
+          "description": "Absorb the jitter in your requirements. A spec-first workflow harness that buffers ambiguity before it reaches your AI coding agent.",
+          "license": "MIT",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220894+00:00"
+        },
+        {
+          "id": "1193464731",
+          "name": "fangz-cs/ClarifyCodeBench",
+          "kind": "repository",
+          "url": "https://github.com/fangz-cs/ClarifyCodeBench",
+          "description": "Interactive benchmark for evaluating LLMs on clarifying ambiguous code requirements. Paper: arXiv:2607.00711",
+          "license": "MIT",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.220896+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "ambiguity",
+      "provider": "crossref",
+      "query": "natural language software requirements ambiguity detection",
+      "status": "ok",
+      "items": [
+        {
+          "id": "10.22215/etd/2025-16872",
+          "name": "Multi-Label Ambiguity Detection in Software Requirements using Language Models",
+          "kind": "paper",
+          "url": "https://doi.org/10.22215/etd/2025-16872",
+          "description": "Carleton University · dissertation",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:11.641147+00:00"
+        },
+        {
+          "id": "10.1109/icdim.2011.6093363",
+          "name": "Minimizing ambiguity in natural language software requirements specification",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icdim.2011.6093363",
+          "description": "IEEE · proceedings-article",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:11.641174+00:00"
+        },
+        {
+          "id": "10.1007/978-3-642-14192-8_21",
+          "name": "Ambiguity in Natural Language Software Requirements: A Case Study",
+          "kind": "paper",
+          "url": "https://doi.org/10.1007/978-3-642-14192-8_21",
+          "description": "Springer Berlin Heidelberg · book-chapter",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:11.641179+00:00"
+        },
+        {
+          "id": "10.1007/s10515-021-00291-0",
+          "name": "Natural language ambiguity resolution by intelligent semantic annotation of software requirements",
+          "kind": "paper",
+          "url": "https://doi.org/10.1007/s10515-021-00291-0",
+          "description": "Springer Science and Business Media LLC · journal-article",
+          "license": "https://www.springer.com/tdm",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:11.641182+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "ambiguity",
+      "provider": "huggingface",
+      "query": "natural language inference",
+      "status": "ok",
+      "items": [
+        {
+          "id": "autoevaluate/natural-language-inference-not-evaluated",
+          "name": "autoevaluate/natural-language-inference-not-evaluated",
+          "kind": "model",
+          "url": "https://huggingface.co/autoevaluate/natural-language-inference-not-evaluated",
+          "description": "text-classification · transformers pytorch tensorboard distilbert text-classification generated_from_trainer dataset:glue license:apache-2.0",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.720395+00:00"
+        },
+        {
+          "id": "autoevaluate/natural-language-inference",
+          "name": "autoevaluate/natural-language-inference",
+          "kind": "model",
+          "url": "https://huggingface.co/autoevaluate/natural-language-inference",
+          "description": "text-classification · transformers pytorch tensorboard distilbert text-classification generated_from_trainer dataset:glue license:apache-2.0",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.720437+00:00"
+        },
+        {
+          "id": "GAIR/rst-natural-language-inference-11b",
+          "name": "GAIR/rst-natural-language-inference-11b",
+          "kind": "model",
+          "url": "https://huggingface.co/GAIR/rst-natural-language-inference-11b",
+          "description": " · transformers pytorch t5 text2text-generation arxiv:2206.11147 license:afl-3.0 text-generation-inference endpoints_compatible",
+          "license": "afl-3.0",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.720445+00:00"
+        },
+        {
+          "id": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-16000Token",
+          "name": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-16000Token",
+          "kind": "model",
+          "url": "https://huggingface.co/nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-16000Token",
+          "description": "text-classification · transformers pytorch bert text-classification text-embeddings-inference endpoints_compatible region:us",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.720450+00:00"
+        },
+        {
+          "id": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-44000Token",
+          "name": "nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-44000Token",
+          "kind": "model",
+          "url": "https://huggingface.co/nourmorsy/PermoBERT-Arabic-Natural-Language-Inference-Farasa-BPE-44000Token",
+          "description": "text-classification · transformers pytorch bert text-classification text-embeddings-inference endpoints_compatible region:us",
+          "license": "unknown",
+          "archived": false,
+          "topic": "ambiguity",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.720454+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "dependencies",
+      "provider": "github",
+      "query": "requirements dependency detection",
+      "status": "ok",
+      "items": [
+        {
+          "id": "169390622",
+          "name": "OpenReqEU/dependency-detection",
+          "kind": "repository",
+          "url": "https://github.com/OpenReqEU/dependency-detection",
+          "description": "",
+          "license": "EPL-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384735+00:00"
+        },
+        {
+          "id": "898539897",
+          "name": "ardoco/ardoco",
+          "kind": "repository",
+          "url": "https://github.com/ardoco/ardoco",
+          "description": "Mono Repo: Contains core, tlr, and inconsistency detection",
+          "license": "NOASSERTION",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384761+00:00"
+        },
+        {
+          "id": "312064079",
+          "name": "sunilkumarmaurya786693/Intelligence-traffic-monitoring-system",
+          "kind": "repository",
+          "url": "https://github.com/sunilkumarmaurya786693/Intelligence-traffic-monitoring-system",
+          "description": "# Intelligence traffic monitoring system  ### About Due to a huge number of vehicles ,very busy road and parking which may not be possible manually as a human being, tends to get fatigued due to monotonous nature of the job and they cannot keep track of the vehicles when there are multiple vehicles ",
+          "license": "MIT",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384766+00:00"
+        },
+        {
+          "id": "117672261",
+          "name": "ginking/archimedes-1",
+          "kind": "repository",
+          "url": "https://github.com/ginking/archimedes-1",
+          "description": "Archimedes 1 is a bot based sentient based trader, heavily influenced on forked existing bots, with a few enhancements here or there, this was completed to understand how the bots worked to roll the forward in our own manner to our own complete ai based trading system (Archimedes 2:0)   This bot wat",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384769+00:00"
+        },
+        {
+          "id": "103806131",
+          "name": "dipankarsk/Feature-Selection-Hybrid",
+          "kind": "repository",
+          "url": "https://github.com/dipankarsk/Feature-Selection-Hybrid",
+          "description": "Intrusion Detection is a technique to identify the abnormal behavior of system due to attack. The unusual behavior of the environment is then identified and steps are taken and methods are formed to classify and recognize attacks. Data set containing a number of records sometimes may decrease the cl",
+          "license": "unknown",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384772+00:00"
+        },
+        {
+          "id": "462725815",
+          "name": "Cashcoin123/Cashcoin123",
+          "kind": "repository",
+          "url": "https://github.com/Cashcoin123/Cashcoin123",
+          "description": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What is an Application Card?  <!-- Do not modify this text.-->  GitHub’s application and platform cards are intended to help you understand how ",
+          "license": "unknown",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384775+00:00"
+        },
+        {
+          "id": "1022370012",
+          "name": "Sbatchu1901/Emotion_Detection",
+          "kind": "repository",
+          "url": "https://github.com/Sbatchu1901/Emotion_Detection",
+          "description": "This project, \"Text-Based Mood Detection Using Machine Learning and Emotion Identification\", analyzes and predicts emotions from text inputs using advanced machine learning techniques. The project includes several components, such as Jupyter notebooks, a Streamlit-based web application, and a requir",
+          "license": "unknown",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384777+00:00"
+        },
+        {
+          "id": "1466938587",
+          "name": "shahvatsalofficial/intentsutra-ai",
+          "kind": "repository",
+          "url": "https://github.com/shahvatsalofficial/intentsutra-ai",
+          "description": "Local-first requirements-to-evidence traceability CLI: revision-bound IDs, human approvals, hash-pinned evidence, stale-evidence detection, independent audit reports in Markdown, HTML and JSON. Zero dependencies. Not a certification.",
+          "license": "Apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "GitHub",
+          "observedAt": "2026-12-28T09:47:13.384779+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "dependencies",
+      "provider": "crossref",
+      "query": "software requirements dependency detection",
+      "status": "ok",
+      "items": [
+        {
+          "id": "10.1007/s00766-008-0066-4",
+          "name": "Managing requirements inter-dependency for software product line derivation",
+          "kind": "paper",
+          "url": "https://doi.org/10.1007/s00766-008-0066-4",
+          "description": "Springer Science and Business Media LLC · journal-article",
+          "license": "http://www.springer.com/tdm",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:16.830129+00:00"
+        },
+        {
+          "id": "10.1007/s00766-014-0215-x",
+          "name": "Analyzing and predicting software integration bugs using network analysis on requirements dependency network",
+          "kind": "paper",
+          "url": "https://doi.org/10.1007/s00766-014-0215-x",
+          "description": "Springer Science and Business Media LLC · journal-article",
+          "license": "http://www.springer.com/tdm",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:16.830155+00:00"
+        },
+        {
+          "id": "10.1016/j.infsof.2025.107702",
+          "name": "Beyond domain dependency in security requirements identification",
+          "kind": "paper",
+          "url": "https://doi.org/10.1016/j.infsof.2025.107702",
+          "description": "Elsevier BV · journal-article",
+          "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:16.830159+00:00"
+        },
+        {
+          "id": "10.1109/icoris.2019.8874920",
+          "name": "Requirements Dependency Graph Modeling on Software Requirements Specification Using Text Analysis",
+          "kind": "paper",
+          "url": "https://doi.org/10.1109/icoris.2019.8874920",
+          "description": "IEEE · proceedings-article",
+          "license": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Crossref",
+          "observedAt": "2026-12-28T09:47:16.830161+00:00"
+        }
+      ]
+    },
+    {
+      "topic": "dependencies",
+      "provider": "huggingface",
+      "query": "sentence-transformers",
+      "status": "ok",
+      "items": [
+        {
+          "id": "sentence-transformers/all-MiniLM-L6-v2",
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch tf rust onnx safetensors openvino bert",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.767296+00:00"
+        },
+        {
+          "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino bert feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.767325+00:00"
+        },
+        {
+          "id": "sentence-transformers/all-mpnet-base-v2",
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch onnx safetensors openvino mpnet fill-mask feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.767332+00:00"
+        },
+        {
+          "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "name": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch tf onnx safetensors openvino xlm-roberta feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.767338+00:00"
+        },
+        {
+          "id": "sentence-transformers/all-MiniLM-L12-v2",
+          "name": "sentence-transformers/all-MiniLM-L12-v2",
+          "kind": "model",
+          "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2",
+          "description": "sentence-similarity · sentence-transformers pytorch rust onnx safetensors openvino bert feature-extraction",
+          "license": "apache-2.0",
+          "archived": false,
+          "topic": "dependencies",
+          "provider": "Hugging Face",
+          "observedAt": "2026-12-28T09:47:06.767344+00:00"
+        }
+      ]
+    }
+  ],
+  "rawBriefTransmitted": false
+}
